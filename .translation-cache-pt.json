@@ -325,5 +325,8 @@
   "Mana Particle Cannon・Heavy Fire": "Canhão de Partículas de Mana・Fogo Pesado",
   "Dimension Slash・Flurry": "Barra Dimensional・Flurry",
   "Dimension Slash・Ambush": "Corte Dimensional・Emboscada",
-  "Dimension Slash・Havoc": "Corte Dimensional・Havoc"
+  "Dimension Slash・Havoc": "Corte Dimensional・Havoc",
+  "Attacks all enemies to grant Irresistible for 2 turns, and then leaves the battle until your next turn. Increases the damage of [Zoltraak・Snipe] by 50%, up to 200%, each time this skill is used.": "Ataca todos os inimigos para conceder Irresistível por 2 turnos e depois sai da batalha até o próximo turno. Aumenta o dano de [Zoltraak・Snipe] em 50%, até 200%, cada vez que esta habilidade é usada.",
+  "Attacks all enemies to grant Irresistible for 2 turns, and then leaves the battle until your next turn. Increases the damage of [Mana Particle Cannon・Snipe] by 50%, up to 200%, each time this skill is used.": "Ataca todos os inimigos para conceder Irresistível por 2 turnos e depois sai da batalha até o próximo turno. Aumenta o dano do [Canhão de Partículas de Mana・Snipe] em 50%, até 200%, cada vez que esta habilidade é usada.",
+  "제작용 더미": "boneco de artesanato"
 }

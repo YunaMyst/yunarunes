@@ -3659,7 +3659,7 @@
     },
     {
       "id": 3126,
-      "name": "Freu",
+      "name": "Freuen",
       "element": "Dark",
       "family": "36300",
       "role": "Attack",
@@ -3667,11 +3667,11 @@
       "awakeningLevel": 1,
       "isSecondAwakening": false,
       "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0229_1_5.png",
-      "detailsKey": "Freu|Dark|5|A1"
+      "detailsKey": "Freuen|Dark|5|A1"
     },
     {
       "id": 3123,
-      "name": "Freu",
+      "name": "Freuen",
       "element": "Fire",
       "family": "36300",
       "role": "Attack",
@@ -3679,11 +3679,11 @@
       "awakeningLevel": 1,
       "isSecondAwakening": false,
       "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0229_1_2.png",
-      "detailsKey": "Freu|Fire|5|A1"
+      "detailsKey": "Freuen|Fire|5|A1"
     },
     {
       "id": 3125,
-      "name": "Freu",
+      "name": "Freuen",
       "element": "Light",
       "family": "36300",
       "role": "Attack",
@@ -3691,11 +3691,11 @@
       "awakeningLevel": 1,
       "isSecondAwakening": false,
       "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0229_1_4.png",
-      "detailsKey": "Freu|Light|5|A1"
+      "detailsKey": "Freuen|Light|5|A1"
     },
     {
       "id": 3122,
-      "name": "Freu",
+      "name": "Freuen",
       "element": "Water",
       "family": "36300",
       "role": "Attack",
@@ -3703,11 +3703,11 @@
       "awakeningLevel": 1,
       "isSecondAwakening": false,
       "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0229_1_1.png",
-      "detailsKey": "Freu|Water|5|A1"
+      "detailsKey": "Freuen|Water|5|A1"
     },
     {
       "id": 3124,
-      "name": "Freu",
+      "name": "Freuen",
       "element": "Wind",
       "family": "36300",
       "role": "Attack",
@@ -3715,7 +3715,7 @@
       "awakeningLevel": 1,
       "isSecondAwakening": false,
       "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0229_1_3.png",
-      "detailsKey": "Freu|Wind|5|A1"
+      "detailsKey": "Freuen|Wind|5|A1"
     },
     {
       "id": 262,
@@ -5276,6 +5276,66 @@
       "isSecondAwakening": true,
       "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0125_3_2.png",
       "detailsKey": "Iron|Fire|3|A2"
+    },
+    {
+      "id": 3156,
+      "name": "Irren",
+      "element": "Dark",
+      "family": "36600",
+      "role": "Attack",
+      "stars": 4,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0232_1_5.png",
+      "detailsKey": "Irren|Dark|4|A1"
+    },
+    {
+      "id": 3153,
+      "name": "Irren",
+      "element": "Fire",
+      "family": "36600",
+      "role": "Attack",
+      "stars": 4,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0232_1_2.png",
+      "detailsKey": "Irren|Fire|4|A1"
+    },
+    {
+      "id": 3155,
+      "name": "Irren",
+      "element": "Light",
+      "family": "36600",
+      "role": "Attack",
+      "stars": 4,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0232_1_4.png",
+      "detailsKey": "Irren|Light|4|A1"
+    },
+    {
+      "id": 3152,
+      "name": "Irren",
+      "element": "Water",
+      "family": "36600",
+      "role": "Attack",
+      "stars": 4,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0232_1_1.png",
+      "detailsKey": "Irren|Water|4|A1"
+    },
+    {
+      "id": 3154,
+      "name": "Irren",
+      "element": "Wind",
+      "family": "36600",
+      "role": "Attack",
+      "stars": 4,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0232_1_3.png",
+      "detailsKey": "Irren|Wind|4|A1"
     },
     {
       "id": 2260,
@@ -6992,66 +7052,6 @@
       "isSecondAwakening": false,
       "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0043_1_0.png",
       "detailsKey": "Ludo|Fire|4|A1"
-    },
-    {
-      "id": 3136,
-      "name": "Luen",
-      "element": "Dark",
-      "family": "36400",
-      "role": "Attack",
-      "stars": 4,
-      "awakeningLevel": 1,
-      "isSecondAwakening": false,
-      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0231_1_5.png",
-      "detailsKey": "Luen|Dark|4|A1"
-    },
-    {
-      "id": 3133,
-      "name": "Luen",
-      "element": "Fire",
-      "family": "36400",
-      "role": "Attack",
-      "stars": 4,
-      "awakeningLevel": 1,
-      "isSecondAwakening": false,
-      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0231_1_2.png",
-      "detailsKey": "Luen|Fire|4|A1"
-    },
-    {
-      "id": 3135,
-      "name": "Luen",
-      "element": "Light",
-      "family": "36400",
-      "role": "Attack",
-      "stars": 5,
-      "awakeningLevel": 1,
-      "isSecondAwakening": false,
-      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0231_1_4.png",
-      "detailsKey": "Luen|Light|5|A1"
-    },
-    {
-      "id": 3132,
-      "name": "Luen",
-      "element": "Water",
-      "family": "36400",
-      "role": "Attack",
-      "stars": 5,
-      "awakeningLevel": 1,
-      "isSecondAwakening": false,
-      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0231_1_1.png",
-      "detailsKey": "Luen|Water|5|A1"
-    },
-    {
-      "id": 3134,
-      "name": "Luen",
-      "element": "Wind",
-      "family": "36400",
-      "role": "Attack",
-      "stars": 5,
-      "awakeningLevel": 1,
-      "isSecondAwakening": false,
-      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0231_1_3.png",
-      "detailsKey": "Luen|Wind|5|A1"
     },
     {
       "id": 605,
@@ -9778,6 +9778,66 @@
       "detailsKey": "ROBO-R40|Water|4|A1"
     },
     {
+      "id": 3146,
+      "name": "Robust",
+      "element": "Dark",
+      "family": "36500",
+      "role": "HP",
+      "stars": 5,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0230_1_5.png",
+      "detailsKey": "Robust|Dark|5|A1"
+    },
+    {
+      "id": 3143,
+      "name": "Robust",
+      "element": "Fire",
+      "family": "36500",
+      "role": "HP",
+      "stars": 5,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0230_1_2.png",
+      "detailsKey": "Robust|Fire|5|A1"
+    },
+    {
+      "id": 3145,
+      "name": "Robust",
+      "element": "Light",
+      "family": "36500",
+      "role": "HP",
+      "stars": 4,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0230_1_4.png",
+      "detailsKey": "Robust|Light|4|A1"
+    },
+    {
+      "id": 3142,
+      "name": "Robust",
+      "element": "Water",
+      "family": "36500",
+      "role": "HP",
+      "stars": 4,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0230_1_1.png",
+      "detailsKey": "Robust|Water|4|A1"
+    },
+    {
+      "id": 3144,
+      "name": "Robust",
+      "element": "Wind",
+      "family": "36500",
+      "role": "HP",
+      "stars": 5,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0230_1_3.png",
+      "detailsKey": "Robust|Wind|5|A1"
+    },
+    {
       "id": 358,
       "name": "Roger",
       "element": "Wind",
@@ -9812,6 +9872,66 @@
       "isSecondAwakening": false,
       "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0100_1_1.png",
       "detailsKey": "Rosemary|Water|4|A1"
+    },
+    {
+      "id": 3136,
+      "name": "Ruhe",
+      "element": "Dark",
+      "family": "36400",
+      "role": "Attack",
+      "stars": 4,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0231_1_5.png",
+      "detailsKey": "Ruhe|Dark|4|A1"
+    },
+    {
+      "id": 3133,
+      "name": "Ruhe",
+      "element": "Fire",
+      "family": "36400",
+      "role": "Attack",
+      "stars": 4,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0231_1_2.png",
+      "detailsKey": "Ruhe|Fire|4|A1"
+    },
+    {
+      "id": 3135,
+      "name": "Ruhe",
+      "element": "Light",
+      "family": "36400",
+      "role": "Attack",
+      "stars": 5,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0231_1_4.png",
+      "detailsKey": "Ruhe|Light|5|A1"
+    },
+    {
+      "id": 3132,
+      "name": "Ruhe",
+      "element": "Water",
+      "family": "36400",
+      "role": "Attack",
+      "stars": 5,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0231_1_1.png",
+      "detailsKey": "Ruhe|Water|5|A1"
+    },
+    {
+      "id": 3134,
+      "name": "Ruhe",
+      "element": "Wind",
+      "family": "36400",
+      "role": "Attack",
+      "stars": 5,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0231_1_3.png",
+      "detailsKey": "Ruhe|Wind|5|A1"
     },
     {
       "id": 818,
@@ -10052,66 +10172,6 @@
       "isSecondAwakening": false,
       "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0049_1_4.png",
       "detailsKey": "Scarlett|Fire|4|A1"
-    },
-    {
-      "id": 3146,
-      "name": "Schporte",
-      "element": "Dark",
-      "family": "36500",
-      "role": "HP",
-      "stars": 5,
-      "awakeningLevel": 1,
-      "isSecondAwakening": false,
-      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0230_1_5.png",
-      "detailsKey": "Schporte|Dark|5|A1"
-    },
-    {
-      "id": 3143,
-      "name": "Schporte",
-      "element": "Fire",
-      "family": "36500",
-      "role": "HP",
-      "stars": 5,
-      "awakeningLevel": 1,
-      "isSecondAwakening": false,
-      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0230_1_2.png",
-      "detailsKey": "Schporte|Fire|5|A1"
-    },
-    {
-      "id": 3145,
-      "name": "Schporte",
-      "element": "Light",
-      "family": "36500",
-      "role": "HP",
-      "stars": 4,
-      "awakeningLevel": 1,
-      "isSecondAwakening": false,
-      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0230_1_4.png",
-      "detailsKey": "Schporte|Light|4|A1"
-    },
-    {
-      "id": 3142,
-      "name": "Schporte",
-      "element": "Water",
-      "family": "36500",
-      "role": "HP",
-      "stars": 4,
-      "awakeningLevel": 1,
-      "isSecondAwakening": false,
-      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0230_1_1.png",
-      "detailsKey": "Schporte|Water|4|A1"
-    },
-    {
-      "id": 3144,
-      "name": "Schporte",
-      "element": "Wind",
-      "family": "36500",
-      "role": "HP",
-      "stars": 5,
-      "awakeningLevel": 1,
-      "isSecondAwakening": false,
-      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0230_1_3.png",
-      "detailsKey": "Schporte|Wind|5|A1"
     },
     {
       "id": 2541,
@@ -12320,66 +12380,6 @@
       "isSecondAwakening": false,
       "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0182_1_3.png",
       "detailsKey": "White Tiger Blade Master|Wind|4|A1"
-    },
-    {
-      "id": 3156,
-      "name": "Wieb",
-      "element": "Dark",
-      "family": "36600",
-      "role": "Attack",
-      "stars": 4,
-      "awakeningLevel": 1,
-      "isSecondAwakening": false,
-      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0232_1_5.png",
-      "detailsKey": "Wieb|Dark|4|A1"
-    },
-    {
-      "id": 3153,
-      "name": "Wieb",
-      "element": "Fire",
-      "family": "36600",
-      "role": "Attack",
-      "stars": 4,
-      "awakeningLevel": 1,
-      "isSecondAwakening": false,
-      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0232_1_2.png",
-      "detailsKey": "Wieb|Fire|4|A1"
-    },
-    {
-      "id": 3155,
-      "name": "Wieb",
-      "element": "Light",
-      "family": "36600",
-      "role": "Attack",
-      "stars": 4,
-      "awakeningLevel": 1,
-      "isSecondAwakening": false,
-      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0232_1_4.png",
-      "detailsKey": "Wieb|Light|4|A1"
-    },
-    {
-      "id": 3152,
-      "name": "Wieb",
-      "element": "Water",
-      "family": "36600",
-      "role": "Attack",
-      "stars": 4,
-      "awakeningLevel": 1,
-      "isSecondAwakening": false,
-      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0232_1_1.png",
-      "detailsKey": "Wieb|Water|4|A1"
-    },
-    {
-      "id": 3154,
-      "name": "Wieb",
-      "element": "Wind",
-      "family": "36600",
-      "role": "Attack",
-      "stars": 4,
-      "awakeningLevel": 1,
-      "isSecondAwakening": false,
-      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0232_1_3.png",
-      "detailsKey": "Wieb|Wind|4|A1"
     },
     {
       "id": 960,

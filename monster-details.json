@@ -8437,7 +8437,7 @@
       {
         "id": 759,
         "name": "Sinkhole",
-        "description": "Inflicts damage to all enemies with a hole that consumes souls and recovers the HP by 50% of the inflicted damage. Absorbs the enemy's Attack Bar by 25% with a 25% chance for each attack.",
+        "description": "Attacks all enemies 3 times with a hole that consumes souls and recovers your HP by 50% of the inflicted damage. Each hit absorbs their Attack Bar by 25% with a 35% chance.",
         "slot": 2,
         "cooltime": 4,
         "hits": 3,
@@ -9013,16 +9013,14 @@
       {
         "id": 859,
         "name": "Wheel of Fire",
-        "description": "Attacks all enemies 3 times with a spinning circle of fire, with each strike having a 30% chance to remove one beneficial effect and stun the enemy for 1 turn. Increases your Attack Speed for 2 turns after the attack when used with full HP.",
+        "description": "Attacks all enemies 4 times with a spinning circle of fire. Each hit removes 1 beneficial effect with a 30% chance and stuns for 1 turn with a 30% chance. Increases your Attack Speed for 2 turns after the attack when used with full HP.",
         "slot": 3,
         "cooltime": 5,
-        "hits": 3,
+        "hits": 4,
         "passive": false,
         "aoe": true,
-        "multiplier": "1.4*{ATK}",
-        "scalesWith": [
-          "ATK"
-        ],
+        "multiplier": "ATK5",
+        "scalesWith": [],
         "effects": [
           "Stun",
           "Remove Buff",
@@ -10850,7 +10848,7 @@
       {
         "id": 2643,
         "name": "Dragon's Might",
-        "description": "Attacks the enemy, inflicting Continuous Damage for 2 turns if the attack lands as a critical hit. Also recovers HP by 50% of the inflicted damage.",
+        "description": "Attacks the enemy to inflict damage that ignores all beneficial effects that reduce damage taken. Inflicts Continuous Damage for 2 turns if you land a Critical Hit.",
         "slot": 1,
         "cooltime": null,
         "hits": 1,
@@ -10862,7 +10860,7 @@
         ],
         "effects": [
           "Continuous DMG",
-          "Self-Heal"
+          "Ignore Damage Reduction"
         ],
         "upgrades": [
           {
@@ -12101,7 +12099,7 @@
       {
         "id": 1243,
         "name": "Warrior's Return",
-        "description": "Revives the dead ally with 30% HP and increases the revived ally's Attack Power for 1 turn. In addition, if [Warrior's Return] skill is available to be used, the skill will be activated instantly when another ally takes damage that causes death. The MAX skill cooldown is increased by 2 turns each, up to 2 times, whenever you revive an ally with this skill.",
+        "description": "Revives a dead ally with 30% HP and increases its Attack Power for 1 turn. In addition, if [Warrior's Return] is not on cooldown when another ally takes fatal damage, the skill will be activated instantly. The MAX skill cooldown is increased by 2 turns, up to 2 times, whenever you revive an ally with this skill.",
         "slot": 3,
         "cooltime": 4,
         "hits": 1,
@@ -22830,7 +22828,7 @@
       {
         "id": 762,
         "name": "Deadly Touch",
-        "description": "Attacks the enemy target 3 times to decrease the Defense for 2 turns with a 35% chance with each attack and exchanges the decrease attack speed effect with the stun effect for 1 turn.",
+        "description": "Attacks the enemy 3 times to decrease its Defense for 2 turns with a 35% chance. In addition, when attacking an enemy granted with Decrease Attack Speed, stuns for 1 turn.",
         "slot": 2,
         "cooltime": 4,
         "hits": 3,
@@ -27527,7 +27525,7 @@
       {
         "id": 763,
         "name": "Deadly Touch",
-        "description": "Attacks the enemy target 3 times to decrease the Defense for 2 turns with a 35% chance with each attack and exchanges the decrease attack speed effect with the freezing effect for 1 turn.",
+        "description": "Attacks the enemy 3 times to decrease its Defense for 2 turns with a 35% chance. In addition, when attacking an enemy granted with Decrease Attack Speed, freezes for 1 turn.",
         "slot": 2,
         "cooltime": 4,
         "hits": 3,
@@ -27567,7 +27565,7 @@
       {
         "id": 765,
         "name": "End of Evolution (Passive)",
-        "description": "Gains immunity against inability effects and decreases the chances of being attacked with a Critical Hit by 30%. In addition, increases your Attack Bar by 25% whenever you get attacked by non critical hits from the enemy. [Automatic Effect]",
+        "description": "Gains immunity against inability effects and decreases the chance of receiving a Critical Hit by 30%. In addition, increases your Attack Bar by 35% whenever hit by a non-Critical Hit. [Automatic Effect]",
         "slot": 3,
         "cooltime": null,
         "hits": 0,
@@ -29228,7 +29226,7 @@
       {
         "id": 646,
         "name": "Destruct Evil",
-        "description": "Attacks the enemy 4 times. Each hit has a 35% chance to remove 1 beneficial effect and decrease its Defense for 2 turns. Afterwards, increases the Attack Bar of all allies by 10%.",
+        "description": "Attacks the enemy 4 times. Each hit has a 35% chance to remove 1 beneficial effect and decrease its Defense for 2 turns. Afterwards, increases the Attack Bar of all allies by 20%.",
         "slot": 3,
         "cooltime": 4,
         "hits": 4,
@@ -30540,10 +30538,10 @@
       {
         "id": 1137,
         "name": "Alter Ego Attack",
-        "description": "Summons an alter ego that attacks the enemy target 6 times to remove 1 beneficial effect granted on the enemy each and stuns the enemy for 1 turn with a 25% chance. Grants Immunity and Invincibility on yourself for 2 turns.",
+        "description": "Summons an alter ego to attack the enemy 5 times. Each hit removes 1 beneficial effect granted on the enemy and stuns for 1 turn with a 25% chance. Afterwards, grants Immunity and Invincible on yourself for 2 turns.",
         "slot": 3,
         "cooltime": 4,
-        "hits": 6,
+        "hits": 5,
         "passive": false,
         "aoe": false,
         "multiplier": "1.5*{ATK}",
@@ -32583,7 +32581,7 @@
       {
         "id": 760,
         "name": "Sinkhole",
-        "description": "Inflicts damage to all enemies with a hole that consumes souls and recovers the HP by 50% of the inflicted damage. Absorbs the enemy's Attack Bar by 25% with a 25% chance for each attack.",
+        "description": "Attacks all enemies 3 times with a hole that consumes souls and recovers your HP by 50% of the inflicted damage. Each hit absorbs their Attack Bar by 25% with a 35% chance.",
         "slot": 2,
         "cooltime": 4,
         "hits": 3,
@@ -34277,21 +34275,24 @@
       {
         "id": 648,
         "name": "Secretive Guard (Passive)",
-        "description": "If an ally receives an attack that kills them, that death will be prevented and 30% of your MAX HP will be transferred to that ally. This skill will not activate if your HP is below 30%. [Automatic Effect]",
+        "description": "When another ally takes fatal damage from an attack, prevents the death and transfers 20% of your MAX HP to that ally. This skill will not activate if your HP is at 20% or below. [Automatic Effect]",
         "slot": 3,
         "cooltime": null,
         "hits": 1,
         "passive": true,
         "aoe": false,
-        "multiplier": "0.3*{MAX HP}",
+        "multiplier": "0.2*{MAX HP}",
         "scalesWith": [
           "MAX HP"
         ],
-        "effects": [],
+        "effects": [
+          "HP reduction",
+          "Heal"
+        ],
         "upgrades": []
       }
     ],
-    "leaderSkill": "Critical Rate 17% General",
+    "leaderSkill": "HP 22% General",
     "awakening": "",
     "awakeningCost": [],
     "skillUpsToMax": 9,
@@ -35644,7 +35645,7 @@
       {
         "id": 2642,
         "name": "Predicted Future",
-        "description": "Attacks all enemies to remove all beneficial effects granted on them with a 90% chance. Inflicts Continuous Damage equal to the number of beneficial effects removed for 2 turns. In addition, decreases the Attack Speed of all enemies for 2 turns with a 75% chance.",
+        "description": "Attacks all enemies to remove all beneficial effects granted on them with a 90% chance. Inflicts Continuous Damage equal to the number of beneficial effects removed for 2 turns. In addition, decreases the Attack Speed of all enemies for 1 turn with a 75% chance.",
         "slot": 2,
         "cooltime": 4,
         "hits": 1,
@@ -37509,7 +37510,7 @@
       {
         "id": 761,
         "name": "Deadly Touch",
-        "description": "Attacks the enemy target 3 times to decrease the Defense for 2 turns with a 35% chance with each attack and exchanges the decrease attack speed effect with the stun effect for 1 turn.",
+        "description": "Attacks the enemy 3 times to decrease its Defense for 2 turns with a 35% chance. In addition, when attacking an enemy granted with Decrease Attack Speed, stuns for 1 turn.",
         "slot": 2,
         "cooltime": 4,
         "hits": 3,
@@ -40227,8 +40228,8 @@
       "SPD": 105,
       "CRI Rate": 15,
       "CRI Dmg": 50,
-      "Resistance": 40,
-      "Accuracy": 0
+      "Resistance": 15,
+      "Accuracy": 25
     },
     "baseStats": {
       "HP": 10215,
@@ -40318,19 +40319,20 @@
       {
         "id": 1155,
         "name": "Dark Guardian Angel",
-        "description": "Increases the Attack Power of all allies for 3 turns. Attacks all enemies 4 times and disturbs the HP recovery for 3 turns with a 30% chance each.",
+        "description": "Increases the Attack Power of all allies for 3 turns, and then attacks all enemies 4 times. Each hit disturbs HP recovery for 3 turns with a 30% chance and leaves a Branding effect for 2 turns with a 30% chance.",
         "slot": 3,
         "cooltime": 5,
         "hits": 4,
         "passive": false,
         "aoe": true,
-        "multiplier": "1.2*{ATK}",
+        "multiplier": "1.3*{ATK}",
         "scalesWith": [
           "ATK"
         ],
         "effects": [
           "Unrecoverable",
-          "Increase ATK"
+          "Increase ATK",
+          "Brand"
         ],
         "upgrades": [
           {
@@ -54894,7 +54896,7 @@
       {
         "id": 1451,
         "name": "Light of Judgement",
-        "description": "Calls upon the power of light to inflict damage ignoring enemy's defense. Gains 1 turn of invincibility if the enemy dies.",
+        "description": "Calls upon the power of light to inflict damage ignoring the enemy's Defense, and then grants Invincible on yourself for 1 turn.",
         "slot": 3,
         "cooltime": 5,
         "hits": 1,
@@ -56087,7 +56089,7 @@
       {
         "id": 1467,
         "name": "Almighty Strength (Passive)",
-        "description": "Decreases the incoming damage by 30% and increases the damage dealt by 50% if the enemy's Attack Power is lower than yours. Removes the inability effect on yourself and another ally whenever you fall under an inability effect, and instantly uses [Calm Mind]. [Automatic Effect]",
+        "description": "Decreases the incoming damage by 40% and increases the damage dealt by 50% if the enemy's Attack Power is lower than yours. Removes the inability effect on yourself and another ally when you fall under an inability effect, and instantly uses [Calm Mind]. [Automatic Effect]",
         "slot": 3,
         "cooltime": 6,
         "hits": 0,
@@ -67279,7 +67281,7 @@
       {
         "id": 2188,
         "name": "Spirit's Will (Passive)",
-        "description": "Counterattacks with a 50% chance when you receive damage, and revives with half of HP at the last dying breath using the power of unbreakable will. [Automatic Effect]",
+        "description": "Counterattacks with a 50% chance when you receive damage, and revives with 70% HP at the last dying breath using the power of unbreakable will. [Automatic Effect]",
         "slot": 3,
         "cooltime": 6,
         "hits": 0,
@@ -74790,7 +74792,7 @@
       {
         "id": 2769,
         "name": "Yoga Fire",
-        "description": "Spits fire from your mouth to attack the enemy. Removes all beneficial effects granted on the target with a 75% chance and inflicts Continuous Damage for 2 turns with a 75% chance.",
+        "description": "Spits fire from your mouth to attack the enemy. Removes all beneficial effects granted on the target with a 75% chance and inflicts 2 Continuous Damage for 2 turns with a 75% chance.",
         "slot": 2,
         "cooltime": 4,
         "hits": 1,
@@ -74802,7 +74804,8 @@
         ],
         "effects": [
           "Continuous DMG",
-          "Remove Buff"
+          "Remove Buff",
+          "Continuous DMG"
         ],
         "upgrades": [
           {
@@ -74939,7 +74942,7 @@
       {
         "id": 2770,
         "name": "Yoga Fire",
-        "description": "Spits fire from your mouth to attack the enemy. Removes all beneficial effects granted on the target with a 75% chance and inflicts Continuous Damage for 2 turns with a 75% chance.",
+        "description": "Spits fire from your mouth to attack the enemy. Removes all beneficial effects granted on the target with a 75% chance and inflicts 2 Continuous Damage for 2 turns with a 75% chance.",
         "slot": 2,
         "cooltime": 4,
         "hits": 1,
@@ -74951,7 +74954,8 @@
         ],
         "effects": [
           "Continuous DMG",
-          "Remove Buff"
+          "Remove Buff",
+          "Continuous DMG"
         ],
         "upgrades": [
           {
@@ -75089,7 +75093,7 @@
       {
         "id": 2771,
         "name": "Yoga Fire",
-        "description": "Spits fire from your mouth to attack the enemy. Removes all beneficial effects granted on the target with a 75% chance and inflicts Continuous Damage for 2 turns with a 75% chance.",
+        "description": "Spits fire from your mouth to attack the enemy. Removes all beneficial effects granted on the target with a 75% chance and inflicts 2 Continuous Damage for 2 turns with a 75% chance.",
         "slot": 2,
         "cooltime": 4,
         "hits": 1,
@@ -75101,6 +75105,7 @@
         ],
         "effects": [
           "Remove Buff",
+          "Continuous DMG",
           "Continuous DMG"
         ],
         "upgrades": [
@@ -75129,7 +75134,7 @@
       {
         "id": 2776,
         "name": "Yoga Flame",
-        "description": "Attacks all enemies 3 times with powerful flames, each attack having a 50% chance to block beneficial effects to be granted on them for 2 turns. Also, destroys the enemy's MAX HP by 50% of the damage dealt.",
+        "description": "Attacks all enemies 3 times with powerful flames. Each hit blocks them from receiving beneficial effects for 2 turns with a 50% chance and blocks them from removing harmful effects for 1 turn with a 50% chance. In addition, destroys the enemy's MAX HP by 50% of the damage dealt.",
         "slot": 3,
         "cooltime": 5,
         "hits": 3,
@@ -75141,7 +75146,8 @@
         ],
         "effects": [
           "Beneficial Effects Blocked",
-          "Destroy HP"
+          "Destroy HP",
+          "Harmful Effect Removal Blocked"
         ],
         "upgrades": [
           {
@@ -77834,7 +77840,7 @@
       {
         "id": 2852,
         "name": "Poison Shot Fire",
-        "description": "Attacks the enemy and removes all beneficial effects granted on the target with a 75% chance and inflicts Continuous Damage for 2 turns with a 75% chance.",
+        "description": "Attacks the enemy to remove all beneficial effects granted on the target with a 75% chance and inflict 2 Continuous Damage for 2 turns with a 75% chance.",
         "slot": 2,
         "cooltime": 4,
         "hits": 1,
@@ -77846,7 +77852,8 @@
         ],
         "effects": [
           "Continuous DMG",
-          "Remove Buff"
+          "Remove Buff",
+          "Continuous DMG"
         ],
         "upgrades": [
           {
@@ -77983,7 +77990,7 @@
       {
         "id": 2853,
         "name": "Poison Shot Fire",
-        "description": "Attacks the enemy and removes all beneficial effects granted on the target with a 75% chance and inflicts Continuous Damage for 2 turns with a 75% chance.",
+        "description": "Attacks the enemy to remove all beneficial effects granted on the target with a 75% chance and inflict 2 Continuous Damage for 2 turns with a 75% chance.",
         "slot": 2,
         "cooltime": 4,
         "hits": 1,
@@ -77995,7 +78002,8 @@
         ],
         "effects": [
           "Continuous DMG",
-          "Remove Buff"
+          "Remove Buff",
+          "Continuous DMG"
         ],
         "upgrades": [
           {
@@ -78133,7 +78141,7 @@
       {
         "id": 2854,
         "name": "Poison Shot Fire",
-        "description": "Attacks the enemy and removes all beneficial effects granted on the target with a 75% chance and inflicts Continuous Damage for 2 turns with a 75% chance.",
+        "description": "Attacks the enemy to remove all beneficial effects granted on the target with a 75% chance and inflict 2 Continuous Damage for 2 turns with a 75% chance.",
         "slot": 2,
         "cooltime": 4,
         "hits": 1,
@@ -78145,7 +78153,8 @@
         ],
         "effects": [
           "Continuous DMG",
-          "Remove Buff"
+          "Remove Buff",
+          "Continuous DMG"
         ],
         "upgrades": [
           {
@@ -78173,7 +78182,7 @@
       {
         "id": 2859,
         "name": "Ruthless Bombing",
-        "description": "Attacks all enemies 3 times, each attack having a 50% chance to block beneficial effects to be granted on them for 2 turns. Also, destroys the enemy's MAX HP by 50% of the damage dealt.",
+        "description": "Attacks all enemies 3 times. Each hit blocks them from receiving beneficial effects for 2 turns with a 50% chance and blocks them from removing harmful effects for 1 turn with a 50% chance. In addition, destroys the enemy's MAX HP by 50% of the damage dealt.",
         "slot": 3,
         "cooltime": 5,
         "hits": 3,
@@ -78185,7 +78194,8 @@
         ],
         "effects": [
           "Destroy HP",
-          "Beneficial Effects Blocked"
+          "Beneficial Effects Blocked",
+          "Harmful Effect Removal Blocked"
         ],
         "upgrades": [
           {
@@ -83355,7 +83365,7 @@
       {
         "id": 3159,
         "name": "Mega Impulse Gun",
-        "description": "Attacks the enemy to increase the target's skill cooldown time by 2 turns and decreases the Attack Bar by 90%. In addition, increases your Attack Bar in proportion to the reduced Attack Bar and decreases your skill cooldown time by 2 turns if you successfully increased the skill cooldown time.",
+        "description": "Attacks the enemy to increase its skill cooldown by 2 turns and decreases its Attack Bar by 80%. In addition, increases your Attack Bar by the amount decreased and decreases your skill cooldown by 2 turns if you successfully increased the skill cooldown.",
         "slot": 3,
         "cooltime": 6,
         "hits": 1,
@@ -85588,13 +85598,13 @@
       {
         "id": 3244,
         "name": "Improvisation (Passive)",
-        "description": "Attacks additionally, dealing damage equal to 100% of your Attack Power when attacking an enemy on your turn. This attack increases the damage by 100% if your HP exceeds 50% and recovers the HP by the damage dealt if it's 50% or below. [Automatic Effect]",
+        "description": "When you attack the enemy on your turn, performs an additional attack to deal damage equal to 100% of your Attack Power. The damage of this attack is increased by 120% if your HP is above 50%. Otherwise, recovers your HP by the damage dealt. [Automatic Effect]",
         "slot": 3,
         "cooltime": null,
         "hits": 0,
         "passive": true,
         "aoe": false,
-        "multiplier": "2.0*{ATK} (Fixed)",
+        "multiplier": "2.2*{ATK} (Fixed)",
         "scalesWith": [
           "ATK"
         ],
@@ -87910,7 +87920,8 @@
         ],
         "effects": [
           "Decrease DEF",
-          "Threat"
+          "Threat",
+          "Shadow's Protection"
         ],
         "upgrades": [
           {
@@ -88049,7 +88060,8 @@
         ],
         "effects": [
           "Decrease DEF",
-          "Threat"
+          "Threat",
+          "Shadow's Protection"
         ],
         "upgrades": [
           {
@@ -88215,7 +88227,7 @@
       {
         "id": 3338,
         "name": "Frantic Chaos",
-        "description": "Removes all beneficial effects on all enemies (boss excluded) and grants 1 to 3 random effects for 2 turns among Decrease Defense, Decrease Attack Speed, and Increase Glancing Hit Chance. Afterwards, guaranteed to exchange their Attack Bar status with each other at random.",
+        "description": "Removes all beneficial effects on all enemies (boss excluded) and grants them 2 to 3 random effects for 2 turns among Decrease Defense, Decrease Attack Speed, and Increase Glancing Hit Chance. Afterwards, guarantees that their Attack Bar statuses are exchanged with each other at random.",
         "slot": 3,
         "cooltime": 6,
         "hits": 0,
@@ -88356,7 +88368,7 @@
       {
         "id": 3339,
         "name": "Infinity Shadow (Passive)",
-        "description": "Ignores Defense when attacking a target tied by the shadow, and decreases the damage taken from the tied target by 30%. Steals 1 beneficial effect whenever you attack the enemy. [Automatic Effect]",
+        "description": "When attacking a target tied by the shadow, ignores its Defense and attacks with a 50% Critical Rate bonus. Steals 1 beneficial effect when you attack the enemy. [Automatic Effect]",
         "slot": 3,
         "cooltime": null,
         "hits": 1,
@@ -88366,7 +88378,7 @@
         "scalesWith": [],
         "effects": [
           "Ignore DEF",
-          "Decrease Damage",
+          "Increase Attack Critical Chance",
           "Steal Buff"
         ],
         "upgrades": []
@@ -88471,7 +88483,8 @@
         ],
         "effects": [
           "Decrease DEF",
-          "Threat"
+          "Threat",
+          "Shadow's Protection"
         ],
         "upgrades": [
           {
@@ -89729,7 +89742,7 @@
       {
         "id": 3377,
         "name": "EMP Shock",
-        "description": "Attacks all enemies to remove one beneficial effect and increases the enemy target's skill cooldown by 2 turns each, and other enemies' skill cooldown by 1 turn each.",
+        "description": "Attacks all enemies to remove 1 beneficial effect. Afterwards, sets the enemy target's skills on MAX cooldown and increases the skill cooldown of other enemies by 1 turn.",
         "slot": 3,
         "cooltime": 5,
         "hits": 1,
@@ -98265,7 +98278,7 @@
       {
         "id": 3608,
         "name": "Vision of Athena",
-        "description": "Decreases the Defense of all enemies for 2 turns with a 60% chance. Increases your Attack Bar by 100% after using the skill.",
+        "description": "Decreases the Defense of all enemies for 2 turns with a 60% chance. Guarantees that the enemy target's Defense is decreased for 2 turns. Afterwards, increases your Attack Bar by 100%.",
         "slot": 2,
         "cooltime": 4,
         "hits": 1,
@@ -98275,7 +98288,8 @@
         "scalesWith": [],
         "effects": [
           "Decrease DEF",
-          "Increase ATB"
+          "Increase ATB",
+          "Decrease DEF"
         ],
         "upgrades": [
           {
@@ -98700,7 +98714,7 @@
       {
         "id": 3611,
         "name": "Vision of Athena",
-        "description": "Decreases the Defense of all enemies for 2 turns with a 60% chance. Increases your Attack Bar by 100% after using the skill.",
+        "description": "Decreases the Defense of all enemies for 2 turns with a 60% chance. Guarantees that the enemy target's Defense is decreased for 2 turns. Afterwards, increases your Attack Bar by 100%.",
         "slot": 2,
         "cooltime": 4,
         "hits": 1,
@@ -98710,7 +98724,8 @@
         "scalesWith": [],
         "effects": [
           "Decrease DEF",
-          "Increase ATB"
+          "Increase ATB",
+          "Decrease DEF"
         ],
         "upgrades": [
           {
@@ -101357,7 +101372,7 @@
       {
         "id": 3713,
         "name": "Hunt Preparation",
-        "description": "Decreases the Defense of all enemies for 2 turns with a 60% chance. Increases your Attack Bar by 100% after using the skill.",
+        "description": "Decreases the Defense of all enemies for 2 turns with a 60% chance. Guarantees that the enemy target's Defense is decreased for 2 turns. Afterwards, increases your Attack Bar by 100%.",
         "slot": 2,
         "cooltime": 4,
         "hits": 1,
@@ -101367,7 +101382,8 @@
         "scalesWith": [],
         "effects": [
           "Decrease DEF",
-          "Increase ATB"
+          "Increase ATB",
+          "Decrease DEF"
         ],
         "upgrades": [
           {
@@ -101798,7 +101814,7 @@
       {
         "id": 3716,
         "name": "Hunt Preparation",
-        "description": "Decreases the Defense of all enemies for 2 turns with a 60% chance. Increases your Attack Bar by 100% after using the skill.",
+        "description": "Decreases the Defense of all enemies for 2 turns with a 60% chance. Guarantees that the enemy target's Defense is decreased for 2 turns. Afterwards, increases your Attack Bar by 100%.",
         "slot": 2,
         "cooltime": 4,
         "hits": 1,
@@ -101808,7 +101824,8 @@
         "scalesWith": [],
         "effects": [
           "Decrease DEF",
-          "Increase ATB"
+          "Increase ATB",
+          "Decrease DEF"
         ],
         "upgrades": [
           {
@@ -103515,7 +103532,7 @@
       {
         "id": 3772,
         "name": "The Dark Thunderer",
-        "description": "Falls under the Thunderer state that enhances your skills for 3 turns and instantly gains another turn. While under the Thunderer state, your MAX HP increases by 30%. Once the Thunderer state ends, you become stunned for 1 turn. In addition, decreases the skill cooldown of [The Dark Thunderer] by 2 turns each when you are not under the Thunderer state.",
+        "description": "Falls under the Thunderer state that enhances your skills for 3 turns and instantly gains another turn. While under the Thunderer state, your MAX HP increases by 100%. Once the Thunderer state ends, you become stunned for 1 turn. In addition, decreases the skill cooldown of [The Dark Thunderer] by 2 turns each when you are not under the Thunderer state.",
         "slot": 4,
         "cooltime": 5,
         "hits": 0,
@@ -103526,7 +103543,8 @@
         "effects": [
           "Additional Turn",
           "Stun",
-          "Reduce Cooltime"
+          "Reduce Cooltime",
+          "Accumulate MAX HP"
         ],
         "upgrades": [
           {
@@ -122995,7 +123013,7 @@
       {
         "id": 4564,
         "name": "Arsenal of Sacrifice",
-        "description": "Distributes damage to all enemies according to your MAX HP in proportion to the ratio of {nec_stack} gathered in your Arsenal. Consumes all Sacrifice when using this skill while the Arsenal is full.",
+        "description": "Distributes damage equal to 90% of your MAX HP to all enemies in proportion to the ratio of {nec_stack} gathered in your Arsenal. Consumes all Sacrifice when using this skill while the Arsenal is full.",
         "slot": 2,
         "cooltime": 6,
         "hits": 1,
@@ -123576,7 +123594,7 @@
       {
         "id": 4568,
         "name": "Arsenal of Sacrifice",
-        "description": "Distributes damage to all enemies according to your MAX HP in proportion to the ratio of {nec_stack} gathered in your Arsenal. Consumes all Sacrifice when using this skill while the Arsenal is full.",
+        "description": "Distributes damage equal to 90% of your MAX HP to all enemies in proportion to the ratio of {nec_stack} gathered in your Arsenal. Consumes all Sacrifice when using this skill while the Arsenal is full.",
         "slot": 2,
         "cooltime": 6,
         "hits": 1,
@@ -126018,13 +126036,13 @@
       {
         "id": 4632,
         "name": "Pierce",
-        "description": "Attacks the enemy to decrease its Defense for 2 turns with an 80% chance. This attack won't land as a Glancing Hit.",
+        "description": "Attacks the enemy 2 times to decrease its Defense for 2 turns with an 80% chance. This attack won't land as a Glancing Hit.",
         "slot": 2,
         "cooltime": 4,
-        "hits": 1,
+        "hits": 2,
         "passive": false,
         "aoe": false,
-        "multiplier": "6.1*{ATK}",
+        "multiplier": "3.05*{ATK}",
         "scalesWith": [
           "ATK"
         ],
@@ -126469,13 +126487,13 @@
       {
         "id": 4635,
         "name": "Pierce",
-        "description": "Attacks the enemy to decrease its Defense for 2 turns with an 80% chance. This attack won't land as a Glancing Hit.",
+        "description": "Attacks the enemy 2 times to decrease its Defense for 2 turns with an 80% chance. This attack won't land as a Glancing Hit.",
         "slot": 2,
         "cooltime": 4,
-        "hits": 1,
+        "hits": 2,
         "passive": false,
         "aoe": false,
-        "multiplier": "6.1*{ATK}",
+        "multiplier": "3.05*{ATK}",
         "scalesWith": [
           "ATK"
         ],
@@ -129195,13 +129213,13 @@
       {
         "id": 4716,
         "name": "Blade Drive",
-        "description": "Attacks the enemy to decrease its Defense for 2 turns with an 80% chance. This attack won't land as a Glancing Hit.",
+        "description": "Attacks the enemy 2 times to decrease its Defense for 2 turns with an 80% chance. This attack won't land as a Glancing Hit.",
         "slot": 2,
         "cooltime": 4,
-        "hits": 1,
+        "hits": 2,
         "passive": false,
         "aoe": false,
-        "multiplier": "6.1*{ATK}",
+        "multiplier": "3.05*{ATK}",
         "scalesWith": [
           "ATK"
         ],
@@ -129646,13 +129664,13 @@
       {
         "id": 4719,
         "name": "Blade Drive",
-        "description": "Attacks the enemy to decrease its Defense for 2 turns with an 80% chance. This attack won't land as a Glancing Hit.",
+        "description": "Attacks the enemy 2 times to decrease its Defense for 2 turns with an 80% chance. This attack won't land as a Glancing Hit.",
         "slot": 2,
         "cooltime": 4,
-        "hits": 1,
+        "hits": 2,
         "passive": false,
         "aoe": false,
-        "multiplier": "6.1*{ATK}",
+        "multiplier": "3.05*{ATK}",
         "scalesWith": [
           "ATK"
         ],
@@ -132294,8 +132312,8 @@
       "HP": 10545,
       "ATK": 790,
       "DEF": 648,
-      "SPD": 104,
-      "CRI Rate": 30,
+      "SPD": 119,
+      "CRI Rate": 15,
       "CRI Dmg": 50,
       "Resistance": 15,
       "Accuracy": 0
@@ -132304,7 +132322,7 @@
       "HP": 10545,
       "ATK": 790,
       "DEF": 648,
-      "SPD": 104
+      "SPD": 119
     },
     "skills": [
       {
@@ -132389,7 +132407,7 @@
       {
         "id": 4774,
         "name": "Dynamite Heel",
-        "description": "Increases your Attack Speed for 3 turns and attacks the enemy to set its Attack Bar to 0. At this time, increases your Attack Bar by the Attack Bar you decreased. This effect ignores immunity.",
+        "description": "Increases your Attack Speed for 2 turns and attacks the enemy to set its Attack Bar to 0. At this time, increases your Attack Bar by the amount you decreased. This effect ignores immunity.",
         "slot": 3,
         "cooltime": 4,
         "hits": 1,
@@ -132682,7 +132700,7 @@
       {
         "id": 4776,
         "name": "Sky Burial",
-        "description": "Attacks all enemies 6 times. The last hit grants Silence for 1 turn. This attack cannot be counterattacked, and all Attack Bar increasing effects of the enemies (boss excluded) are not activated.",
+        "description": "Attacks all enemies 6 times to remove 1 beneficial effect with a 20% chance on each hit. This attack cannot be counterattacked, and all Attack Bar increasing effects of the enemies (boss excluded) are not activated.",
         "slot": 3,
         "cooltime": 5,
         "hits": 6,
@@ -132695,7 +132713,7 @@
         "effects": [
           "Enemy can't counterattack",
           "Blocked Attack Bar Increasing Effects",
-          "Silence"
+          "Remove Buff"
         ],
         "upgrades": [
           {
@@ -136812,8 +136830,8 @@
       "HP": 10545,
       "ATK": 790,
       "DEF": 648,
-      "SPD": 104,
-      "CRI Rate": 30,
+      "SPD": 119,
+      "CRI Rate": 15,
       "CRI Dmg": 50,
       "Resistance": 15,
       "Accuracy": 0
@@ -136822,7 +136840,7 @@
       "HP": 10545,
       "ATK": 790,
       "DEF": 648,
-      "SPD": 104
+      "SPD": 119
     },
     "skills": [
       {
@@ -136907,7 +136925,7 @@
       {
         "id": 4951,
         "name": "Spinning Roundhouse Kick",
-        "description": "Increases your Attack Speed for 3 turns and attacks the enemy to set its Attack Bar to 0. At this time, increases your Attack Bar by the Attack Bar you decreased. This effect ignores immunity.",
+        "description": "Increases your Attack Speed for 2 turns and attacks the enemy to set its Attack Bar to 0. At this time, increases your Attack Bar by the amount you decreased. This effect ignores immunity.",
         "slot": 3,
         "cooltime": 4,
         "hits": 1,
@@ -137200,7 +137218,7 @@
       {
         "id": 4953,
         "name": "Typhoon Kick Combo",
-        "description": "Attacks all enemies 6 times. The last hit grants Silence for 1 turn. This attack cannot be counterattacked, and all Attack Bar increasing effects of the enemies (boss excluded) are not activated.",
+        "description": "Attacks all enemies 6 times to remove 1 beneficial effect with a 20% chance on each hit. This attack cannot be counterattacked, and all Attack Bar increasing effects of the enemies (boss excluded) are not activated.",
         "slot": 3,
         "cooltime": 5,
         "hits": 6,
@@ -137213,7 +137231,7 @@
         "effects": [
           "Enemy can't counterattack",
           "Blocked Attack Bar Increasing Effects",
-          "Silence"
+          "Remove Buff"
         ],
         "upgrades": [
           {
@@ -140561,7 +140579,7 @@
       {
         "id": 5050,
         "name": "Final Lightning",
-        "description": "Attacks all enemies 2 times. Each hit ignores effects that resist death and stuns them for 1 turn. When attacking on your turn while [Final Lightning] is on cooldown, ignores effects that resist death and stuns the enemy for 1 turn with an 80% chance.",
+        "description": "Attacks all enemies 2 times. Each hit decreases their Attack Bar by 20% and stuns for 1 turn. When attacking on your turn while [Final Lightning] is on cooldown, decreases the Attack Bar by 20% and stuns for 1 turn with an 80% chance.",
         "slot": 3,
         "cooltime": 5,
         "hits": 2,
@@ -140572,9 +140590,9 @@
           "ATK"
         ],
         "effects": [
-          "Ignores Resist Death",
+          "Decrease ATB",
           "Stun",
-          "Ignores Resist Death",
+          "Decrease ATB",
           "Stun"
         ],
         "upgrades": [
@@ -140846,7 +140864,7 @@
       {
         "id": 5063,
         "name": "Strider's Counterattack (Passive)",
-        "description": "If your HP is full at the start of your turn, defends the ally with the lowest HP for 1 turn. In addition, when you counterattack, deals 100% increased damage and recovers the HP of all allies by 15%. [Automatic Effect]",
+        "description": "If your HP is at 80% or above at the start of your turn, defends the ally with the lowest HP for 1 turn. In addition, when you counterattack, deals 100% increased damage and recovers the HP of all allies by 15%. [Automatic Effect]",
         "slot": 3,
         "cooltime": null,
         "hits": 0,
@@ -145251,7 +145269,7 @@
       {
         "id": 5240,
         "name": "Seed of Doom",
-        "description": "Attacks all enemies 2 times. Each hit ignores effects that resist death and stuns them for 1 turn. When attacking on your turn while [Seed of Doom] is on cooldown, ignores effects that resist death and stuns the enemy for 1 turn with an 80% chance.",
+        "description": "Attacks all enemies 2 times. Each hit decreases their Attack Bar by 20% and stuns for 1 turn. When attacking on your turn while [Seed of Doom] is on cooldown, decreases the Attack Bar by 20% and stuns for 1 turn with an 80% chance.",
         "slot": 3,
         "cooltime": 5,
         "hits": 2,
@@ -145536,7 +145554,7 @@
       {
         "id": 5253,
         "name": "Unsheathed Claws (Passive)",
-        "description": "If your HP is full at the start of your turn, defends the ally with the lowest HP for 1 turn. In addition, when you counterattack, deals 100% increased damage and recovers the HP of all allies by 15%. [Automatic Effect]",
+        "description": "If your HP is at 80% or above at the start of your turn, defends the ally with the lowest HP for 1 turn. In addition, when you counterattack, deals 100% increased damage and recovers the HP of all allies by 15%. [Automatic Effect]",
         "slot": 3,
         "cooltime": null,
         "hits": 0,
@@ -147736,7 +147754,7 @@
       {
         "id": 5302,
         "name": "Vollzanbel",
-        "description": "Attacks all enemies 2 to 3 times. Each hit grants Unrevivable for 1 turn and absorbs their Attack Bar by 15%.",
+        "description": "Attacks all enemies 2 to 3 times. Each hit grants Unrevivable for 1 turn, inflicts Continuous Damage for 1 turn, and absorbs their Attack Bar by 15%.",
         "slot": 3,
         "cooltime": 4,
         "hits": 2,
@@ -147748,7 +147766,8 @@
         ],
         "effects": [
           "Unrevivable",
-          "Absorb ATB"
+          "Absorb ATB",
+          "Continuous DMG"
         ],
         "upgrades": [
           {
@@ -147877,7 +147896,7 @@
         "name": "Begin Conquer",
         "description": "Attacks all enemies 3 times. Each hit removes 1 beneficial effect and grants Suppression for 1 turn.",
         "slot": 3,
-        "cooltime": 5,
+        "cooltime": 4,
         "hits": 3,
         "passive": false,
         "aoe": true,
@@ -148302,9 +148321,9 @@
       {
         "id": 5316,
         "name": "Zoltraak・Snipe",
-        "description": "Attacks all enemies to grant Irresistible for 2 turns. After attacking, you leave the battle until your next turn.",
+        "description": "Ataca todos os inimigos para conceder Irresistível por 2 turnos e depois sai da batalha até o próximo turno. Aumenta o dano de [Zoltraak・Snipe] em 50%, até 200%, cada vez que esta habilidade é usada.",
         "slot": 3,
-        "cooltime": 5,
+        "cooltime": 4,
         "hits": 1,
         "passive": false,
         "aoe": true,
@@ -148314,7 +148333,8 @@
         ],
         "effects": [
           "Irresistible",
-          "Leave Battle"
+          "Leave Battle",
+          "Increase Damage"
         ],
         "upgrades": [
           {
@@ -148496,9 +148516,9 @@
       "ATK": 790,
       "DEF": 637,
       "SPD": 103,
-      "CRI Rate": 15,
+      "CRI Rate": 30,
       "CRI Dmg": 50,
-      "Resistance": 40,
+      "Resistance": 15,
       "Accuracy": 0
     },
     "baseStats": {
@@ -148587,7 +148607,7 @@
       {
         "id": 5318,
         "name": "Defensive Magic (Passive)",
-        "description": "When an ally (including yourself) takes fatal damage from an attack, offsets the damage, and then grants Invincible on the ally target for 1 turn. Afterwards, increases your Attack Bar by 50%. [Automatic Effect]",
+        "description": "When an ally (including yourself) takes fatal damage from an attack, offsets the damage, and then grants Invincible on the ally target for 1 turn. Afterwards, increases your Attack Speed for 2 turns and increases your Attack Bar by 50%. [Automatic Effect]",
         "slot": 3,
         "cooltime": 6,
         "hits": 0,
@@ -148598,7 +148618,8 @@
         "effects": [
           "Offset Damage",
           "Invincible",
-          "Increase ATB"
+          "Increase ATB",
+          "Increase ATK SPD"
         ],
         "upgrades": [
           {
@@ -148869,7 +148890,7 @@
       {
         "id": 5320,
         "name": "Zoltraak・Fogo Pesado",
-        "description": "Attacks all enemies to increase their chance of landing a Glancing Hit for 2 turns and decrease their Attack Bar by 30%.",
+        "description": "Attacks all enemies to increase their chance of landing a Glancing Hit for 2 turns and decrease their Attack Bar by 100%.",
         "slot": 3,
         "cooltime": 5,
         "hits": 1,
@@ -148939,7 +148960,7 @@
       {
         "id": 5321,
         "name": "Heavy Strike",
-        "description": "Attacks the enemy to deal damage that increases according to your MAX HP. Afterwards, if there is an ally with HP below 70%, goes under the Threat state while enemies attack with a single-target skill 1 time.",
+        "description": "Attacks the enemy to deal damage that increases according to your MAX HP. Afterwards, if there is an ally with HP below 60%, goes under the Threat state while enemies attack with a single-target skill 1 time.",
         "slot": 1,
         "cooltime": null,
         "hits": 1,
@@ -149079,7 +149100,7 @@
       {
         "id": 5322,
         "name": "Heavy Strike",
-        "description": "Attacks the enemy to deal damage that increases according to your MAX HP. Afterwards, if there is an ally with HP below 70%, goes under the Threat state while enemies attack with a single-target skill 1 time.",
+        "description": "Attacks the enemy to deal damage that increases according to your MAX HP. Afterwards, if there is an ally with HP below 60%, goes under the Threat state while enemies attack with a single-target skill 1 time.",
         "slot": 1,
         "cooltime": null,
         "hits": 1,
@@ -149156,9 +149177,9 @@
       {
         "id": 5332,
         "name": "Cleaving Light!",
-        "description": "Attacks the enemy to deal damage proportionate to your MAX HP and additional damage equal to your HP lost. Enemies defeated by this attack cannot be revived during battle.",
+        "description": "Attacks the enemy to deal damage proportionate to your MAX HP and additional damage equal to your HP lost. Enemies defeated by this attack cannot be revived during battle. If no enemy is defeated, goes under the Threat state while enemies attack with a single-target skill 2 times.",
         "slot": 3,
-        "cooltime": 5,
+        "cooltime": 4,
         "hits": 1,
         "passive": false,
         "aoe": false,
@@ -149168,7 +149189,8 @@
         ],
         "effects": [
           "Increase Damage",
-          "Anti-Revive"
+          "Anti-Revive",
+          "Threat"
         ],
         "upgrades": [
           {
@@ -149222,7 +149244,7 @@
       {
         "id": 5323,
         "name": "Heavy Strike",
-        "description": "Attacks the enemy to deal damage that increases according to your MAX HP. Afterwards, if there is an ally with HP below 70%, goes under the Threat state while enemies attack with a single-target skill 1 time.",
+        "description": "Attacks the enemy to deal damage that increases according to your MAX HP. Afterwards, if there is an ally with HP below 60%, goes under the Threat state while enemies attack with a single-target skill 1 time.",
         "slot": 1,
         "cooltime": null,
         "hits": 1,
@@ -149358,7 +149380,7 @@
       {
         "id": 5324,
         "name": "Heavy Strike",
-        "description": "Attacks the enemy to deal damage that increases according to your MAX HP. Afterwards, if there is an ally with HP below 70%, goes under the Threat state while enemies attack with a single-target skill 1 time.",
+        "description": "Attacks the enemy to deal damage that increases according to your MAX HP. Afterwards, if there is an ally with HP below 60%, goes under the Threat state while enemies attack with a single-target skill 1 time.",
         "slot": 1,
         "cooltime": null,
         "hits": 1,
@@ -149505,7 +149527,7 @@
       {
         "id": 5325,
         "name": "Heavy Strike",
-        "description": "Attacks the enemy to deal damage that increases according to your MAX HP. Afterwards, if there is an ally with HP below 70%, goes under the Threat state while enemies attack with a single-target skill 1 time.",
+        "description": "Attacks the enemy to deal damage that increases according to your MAX HP. Afterwards, if there is an ally with HP below 60%, goes under the Threat state while enemies attack with a single-target skill 1 time.",
         "slot": 1,
         "cooltime": null,
         "hits": 1,
@@ -149586,7 +149608,7 @@
       {
         "id": 5335,
         "name": "Inheriting Master's Will (Passive)",
-        "description": "Increases your Attack Bar by 20% when using [Heavy Strike], and deals additional damage equal to 15% of your MAX HP when using [Lightning Strike!]. In addition, removes 1 harmful effect granted on yourself when you gain a turn with less than 50% HP. [Automatic Effect]",
+        "description": "Increases your Attack Bar by 20% when using [Heavy Strike], and deals additional damage equal to 10% of your MAX HP when using [Lightning Strike!]. In addition, removes 1 harmful effect granted on yourself when you gain a turn with less than 50% HP. [Automatic Effect]",
         "slot": 3,
         "cooltime": null,
         "hits": 0,
@@ -150584,7 +150606,7 @@
       {
         "id": 5405,
         "name": "Squash",
-        "description": "Attacks all enemies to stun for 1 turn and absorb their Attack Bar. The damage is proportionate to your MAX HP. The fewer enemies there are, the greater the damage dealt and the amount of Attack Bar absorbed. In addition, increases your MAX HP by 20%, up to 100%, each time this skill is used.",
+        "description": "Attacks all enemies to stun for 1 turn and absorb their Attack Bar. The damage is proportionate to your MAX HP. The fewer enemies there are, the greater the damage dealt and the amount of Attack Bar absorbed. In addition, increases your MAX HP by 70%, up to 350%, each time this skill is used.",
         "slot": 3,
         "cooltime": 5,
         "hits": 1,
@@ -151202,8 +151224,8 @@
     },
     "source": "https://swarfarm.com/bestiary/36211-water-kiel"
   },
-  "Freu|Water|5|A1": {
-    "name": "Freu",
+  "Freuen|Water|5|A1": {
+    "name": "Freuen",
     "element": "Water",
     "naturalStars": 5,
     "baseStars": 6,
@@ -151341,10 +151363,10 @@
       "mainStats": {},
       "subStats": []
     },
-    "source": "https://swarfarm.com/bestiary/36311-water-freu"
+    "source": "https://swarfarm.com/bestiary/36311-water-freuen"
   },
-  "Freu|Fire|5|A1": {
-    "name": "Freu",
+  "Freuen|Fire|5|A1": {
+    "name": "Freuen",
     "element": "Fire",
     "naturalStars": 5,
     "baseStars": 6,
@@ -151438,7 +151460,7 @@
       {
         "id": 5423,
         "name": "Arcane Discharge",
-        "description": "Attacks all enemies 2 to 3 times. Each hit grants Unrevivable for 1 turn and absorbs their Attack Bar by 15%.",
+        "description": "Attacks all enemies 2 to 3 times. Each hit grants Unrevivable for 1 turn, inflicts Continuous Damage for 1 turn, and absorbs their Attack Bar by 15%.",
         "slot": 3,
         "cooltime": 4,
         "hits": 2,
@@ -151450,7 +151472,8 @@
         ],
         "effects": [
           "Unrevivable",
-          "Absorb ATB"
+          "Absorb ATB",
+          "Continuous DMG"
         ],
         "upgrades": [
           {
@@ -151480,10 +151503,10 @@
       "mainStats": {},
       "subStats": []
     },
-    "source": "https://swarfarm.com/bestiary/36312-fire-freu"
+    "source": "https://swarfarm.com/bestiary/36312-fire-freuen"
   },
-  "Freu|Wind|5|A1": {
-    "name": "Freu",
+  "Freuen|Wind|5|A1": {
+    "name": "Freuen",
     "element": "Wind",
     "naturalStars": 5,
     "baseStars": 6,
@@ -151579,7 +151602,7 @@
         "name": "Arcane Thunderbolt",
         "description": "Attacks all enemies 3 times. Each hit removes 1 beneficial effect and grants Suppression for 1 turn.",
         "slot": 3,
-        "cooltime": 5,
+        "cooltime": 4,
         "hits": 3,
         "passive": false,
         "aoe": true,
@@ -151619,10 +151642,10 @@
       "mainStats": {},
       "subStats": []
     },
-    "source": "https://swarfarm.com/bestiary/36313-wind-freu"
+    "source": "https://swarfarm.com/bestiary/36313-wind-freuen"
   },
-  "Freu|Light|5|A1": {
-    "name": "Freu",
+  "Freuen|Light|5|A1": {
+    "name": "Freuen",
     "element": "Light",
     "naturalStars": 5,
     "baseStars": 6,
@@ -151756,10 +151779,10 @@
       "mainStats": {},
       "subStats": []
     },
-    "source": "https://swarfarm.com/bestiary/36314-light-freu"
+    "source": "https://swarfarm.com/bestiary/36314-light-freuen"
   },
-  "Freu|Dark|5|A1": {
-    "name": "Freu",
+  "Freuen|Dark|5|A1": {
+    "name": "Freuen",
     "element": "Dark",
     "naturalStars": 5,
     "baseStars": 6,
@@ -151896,10 +151919,10 @@
       "mainStats": {},
       "subStats": []
     },
-    "source": "https://swarfarm.com/bestiary/36315-dark-freu"
+    "source": "https://swarfarm.com/bestiary/36315-dark-freuen"
   },
-  "Luen|Water|5|A1": {
-    "name": "Luen",
+  "Ruhe|Water|5|A1": {
+    "name": "Ruhe",
     "element": "Water",
     "naturalStars": 5,
     "baseStars": 6,
@@ -152004,9 +152027,9 @@
       {
         "id": 5437,
         "name": "Canhão de Partículas de Mana・Snipe",
-        "description": "Attacks all enemies to grant Irresistible for 2 turns. After attacking, you leave the battle until your next turn.",
+        "description": "Ataca todos os inimigos para conceder Irresistível por 2 turnos e depois sai da batalha até o próximo turno. Aumenta o dano do [Canhão de Partículas de Mana・Snipe] em 50%, até 200%, cada vez que esta habilidade é usada.",
         "slot": 3,
-        "cooltime": 5,
+        "cooltime": 4,
         "hits": 1,
         "passive": false,
         "aoe": true,
@@ -152016,7 +152039,8 @@
         ],
         "effects": [
           "Irresistible",
-          "Leave Battle"
+          "Leave Battle",
+          "Increase Damage"
         ],
         "upgrades": [
           {
@@ -152042,10 +152066,10 @@
       "mainStats": {},
       "subStats": []
     },
-    "source": "https://swarfarm.com/bestiary/36411-water-luen"
+    "source": "https://swarfarm.com/bestiary/36411-water-ruhe"
   },
-  "Luen|Fire|4|A1": {
-    "name": "Luen",
+  "Ruhe|Fire|4|A1": {
+    "name": "Ruhe",
     "element": "Fire",
     "naturalStars": 4,
     "baseStars": 5,
@@ -152181,10 +152205,10 @@
       "mainStats": {},
       "subStats": []
     },
-    "source": "https://swarfarm.com/bestiary/36412-fire-luen"
+    "source": "https://swarfarm.com/bestiary/36412-fire-ruhe"
   },
-  "Luen|Wind|5|A1": {
-    "name": "Luen",
+  "Ruhe|Wind|5|A1": {
+    "name": "Ruhe",
     "element": "Wind",
     "naturalStars": 5,
     "baseStars": 6,
@@ -152198,9 +152222,9 @@
       "ATK": 790,
       "DEF": 637,
       "SPD": 103,
-      "CRI Rate": 15,
+      "CRI Rate": 30,
       "CRI Dmg": 50,
-      "Resistance": 40,
+      "Resistance": 15,
       "Accuracy": 0
     },
     "baseStats": {
@@ -152289,7 +152313,7 @@
       {
         "id": 5439,
         "name": "Safety Barrier (Passive)",
-        "description": "When an ally (including yourself) takes fatal damage from an attack, offsets the damage, and then grants Invincible on the ally target for 1 turn. Afterwards, increases your Attack Bar by 50%. [Automatic Effect]",
+        "description": "When an ally (including yourself) takes fatal damage from an attack, offsets the damage, and then grants Invincible on the ally target for 1 turn. Afterwards, increases your Attack Speed for 2 turns and increases your Attack Bar by 50%. [Automatic Effect]",
         "slot": 3,
         "cooltime": 6,
         "hits": 0,
@@ -152322,10 +152346,10 @@
       "mainStats": {},
       "subStats": []
     },
-    "source": "https://swarfarm.com/bestiary/36413-wind-luen"
+    "source": "https://swarfarm.com/bestiary/36413-wind-ruhe"
   },
-  "Luen|Light|5|A1": {
-    "name": "Luen",
+  "Ruhe|Light|5|A1": {
+    "name": "Ruhe",
     "element": "Light",
     "naturalStars": 5,
     "baseStars": 6,
@@ -152463,10 +152487,10 @@
       "mainStats": {},
       "subStats": []
     },
-    "source": "https://swarfarm.com/bestiary/36414-light-luen"
+    "source": "https://swarfarm.com/bestiary/36414-light-ruhe"
   },
-  "Luen|Dark|4|A1": {
-    "name": "Luen",
+  "Ruhe|Dark|4|A1": {
+    "name": "Ruhe",
     "element": "Dark",
     "naturalStars": 4,
     "baseStars": 5,
@@ -152571,7 +152595,7 @@
       {
         "id": 5441,
         "name": "Canhão de Partículas de Mana・Fogo Pesado",
-        "description": "Attacks all enemies to increase their chance of landing a Glancing Hit for 2 turns and decrease their Attack Bar by 30%.",
+        "description": "Attacks all enemies to increase their chance of landing a Glancing Hit for 2 turns and decrease their Attack Bar by 100%.",
         "slot": 3,
         "cooltime": 5,
         "hits": 1,
@@ -152609,10 +152633,10 @@
       "mainStats": {},
       "subStats": []
     },
-    "source": "https://swarfarm.com/bestiary/36415-dark-luen"
+    "source": "https://swarfarm.com/bestiary/36415-dark-ruhe"
   },
-  "Schporte|Water|4|A1": {
-    "name": "Schporte",
+  "Robust|Water|4|A1": {
+    "name": "Robust",
     "element": "Water",
     "naturalStars": 4,
     "baseStars": 5,
@@ -152641,7 +152665,7 @@
       {
         "id": 5442,
         "name": "Dash Smash",
-        "description": "Attacks the enemy to deal damage that increases according to your MAX HP. Afterwards, if there is an ally with HP below 70%, goes under the Threat state while enemies attack with a single-target skill 1 time.",
+        "description": "Attacks the enemy to deal damage that increases according to your MAX HP. Afterwards, if there is an ally with HP below 60%, goes under the Threat state while enemies attack with a single-target skill 1 time.",
         "slot": 1,
         "cooltime": null,
         "hits": 1,
@@ -152749,10 +152773,10 @@
       "mainStats": {},
       "subStats": []
     },
-    "source": "https://swarfarm.com/bestiary/36511-water-schporte"
+    "source": "https://swarfarm.com/bestiary/36511-water-robust"
   },
-  "Schporte|Fire|5|A1": {
-    "name": "Schporte",
+  "Robust|Fire|5|A1": {
+    "name": "Robust",
     "element": "Fire",
     "naturalStars": 5,
     "baseStars": 6,
@@ -152781,7 +152805,7 @@
       {
         "id": 5443,
         "name": "Dash Smash",
-        "description": "Attacks the enemy to deal damage that increases according to your MAX HP. Afterwards, if there is an ally with HP below 70%, goes under the Threat state while enemies attack with a single-target skill 1 time.",
+        "description": "Attacks the enemy to deal damage that increases according to your MAX HP. Afterwards, if there is an ally with HP below 60%, goes under the Threat state while enemies attack with a single-target skill 1 time.",
         "slot": 1,
         "cooltime": null,
         "hits": 1,
@@ -152858,9 +152882,9 @@
       {
         "id": 5453,
         "name": "Ignition Swing",
-        "description": "Attacks the enemy to deal damage proportionate to your MAX HP and additional damage equal to your HP lost. Enemies defeated by this attack cannot be revived during battle.",
+        "description": "Attacks the enemy to deal damage proportionate to your MAX HP and additional damage equal to your HP lost. Enemies defeated by this attack cannot be revived during battle. If no enemy is defeated, goes under the Threat state while enemies attack with a single-target skill 2 times.",
         "slot": 3,
-        "cooltime": 5,
+        "cooltime": 4,
         "hits": 1,
         "passive": false,
         "aoe": false,
@@ -152870,7 +152894,8 @@
         ],
         "effects": [
           "Increase Damage",
-          "Anti-Revive"
+          "Anti-Revive",
+          "Threat"
         ],
         "upgrades": [
           {
@@ -152892,10 +152917,10 @@
       "mainStats": {},
       "subStats": []
     },
-    "source": "https://swarfarm.com/bestiary/36512-fire-schporte"
+    "source": "https://swarfarm.com/bestiary/36512-fire-robust"
   },
-  "Schporte|Wind|5|A1": {
-    "name": "Schporte",
+  "Robust|Wind|5|A1": {
+    "name": "Robust",
     "element": "Wind",
     "naturalStars": 5,
     "baseStars": 6,
@@ -152924,7 +152949,7 @@
       {
         "id": 5444,
         "name": "Dash Smash",
-        "description": "Attacks the enemy to deal damage that increases according to your MAX HP. Afterwards, if there is an ally with HP below 70%, goes under the Threat state while enemies attack with a single-target skill 1 time.",
+        "description": "Attacks the enemy to deal damage that increases according to your MAX HP. Afterwards, if there is an ally with HP below 60%, goes under the Threat state while enemies attack with a single-target skill 1 time.",
         "slot": 1,
         "cooltime": null,
         "hits": 1,
@@ -153028,10 +153053,10 @@
       "mainStats": {},
       "subStats": []
     },
-    "source": "https://swarfarm.com/bestiary/36513-wind-schporte"
+    "source": "https://swarfarm.com/bestiary/36513-wind-robust"
   },
-  "Schporte|Light|4|A1": {
-    "name": "Schporte",
+  "Robust|Light|4|A1": {
+    "name": "Robust",
     "element": "Light",
     "naturalStars": 4,
     "baseStars": 5,
@@ -153060,7 +153085,7 @@
       {
         "id": 5445,
         "name": "Dash Smash",
-        "description": "Attacks the enemy to deal damage that increases according to your MAX HP. Afterwards, if there is an ally with HP below 70%, goes under the Threat state while enemies attack with a single-target skill 1 time.",
+        "description": "Attacks the enemy to deal damage that increases according to your MAX HP. Afterwards, if there is an ally with HP below 60%, goes under the Threat state while enemies attack with a single-target skill 1 time.",
         "slot": 1,
         "cooltime": null,
         "hits": 1,
@@ -153175,10 +153200,10 @@
       "mainStats": {},
       "subStats": []
     },
-    "source": "https://swarfarm.com/bestiary/36514-light-schporte"
+    "source": "https://swarfarm.com/bestiary/36514-light-robust"
   },
-  "Schporte|Dark|5|A1": {
-    "name": "Schporte",
+  "Robust|Dark|5|A1": {
+    "name": "Robust",
     "element": "Dark",
     "naturalStars": 5,
     "baseStars": 6,
@@ -153207,7 +153232,7 @@
       {
         "id": 5446,
         "name": "Dash Smash",
-        "description": "Attacks the enemy to deal damage that increases according to your MAX HP. Afterwards, if there is an ally with HP below 70%, goes under the Threat state while enemies attack with a single-target skill 1 time.",
+        "description": "Attacks the enemy to deal damage that increases according to your MAX HP. Afterwards, if there is an ally with HP below 60%, goes under the Threat state while enemies attack with a single-target skill 1 time.",
         "slot": 1,
         "cooltime": null,
         "hits": 1,
@@ -153288,7 +153313,7 @@
       {
         "id": 5456,
         "name": "Overpower (Passive)",
-        "description": "Increases your Attack Bar by 20% when using [Dash Smash], and deals additional damage equal to 15% of your MAX HP when using [Jump Smash]. In addition, removes 1 harmful effect granted on yourself when you gain a turn with less than 50% HP. [Automatic Effect]",
+        "description": "Increases your Attack Bar by 20% when using [Dash Smash], and deals additional damage equal to 10% of your MAX HP when using [Jump Smash]. In addition, removes 1 harmful effect granted on yourself when you gain a turn with less than 50% HP. [Automatic Effect]",
         "slot": 3,
         "cooltime": null,
         "hits": 0,
@@ -153316,10 +153341,10 @@
       "mainStats": {},
       "subStats": []
     },
-    "source": "https://swarfarm.com/bestiary/36515-dark-schporte"
+    "source": "https://swarfarm.com/bestiary/36515-dark-robust"
   },
-  "Wieb|Water|4|A1": {
-    "name": "Wieb",
+  "Irren|Water|4|A1": {
+    "name": "Irren",
     "element": "Water",
     "naturalStars": 4,
     "baseStars": 5,
@@ -153458,10 +153483,10 @@
       "mainStats": {},
       "subStats": []
     },
-    "source": "https://swarfarm.com/bestiary/36611-water-wieb"
+    "source": "https://swarfarm.com/bestiary/36611-water-irren"
   },
-  "Wieb|Fire|4|A1": {
-    "name": "Wieb",
+  "Irren|Fire|4|A1": {
+    "name": "Irren",
     "element": "Fire",
     "naturalStars": 4,
     "baseStars": 5,
@@ -153603,10 +153628,10 @@
       "mainStats": {},
       "subStats": []
     },
-    "source": "https://swarfarm.com/bestiary/36612-fire-wieb"
+    "source": "https://swarfarm.com/bestiary/36612-fire-irren"
   },
-  "Wieb|Wind|4|A1": {
-    "name": "Wieb",
+  "Irren|Wind|4|A1": {
+    "name": "Irren",
     "element": "Wind",
     "naturalStars": 4,
     "baseStars": 5,
@@ -153748,10 +153773,10 @@
       "mainStats": {},
       "subStats": []
     },
-    "source": "https://swarfarm.com/bestiary/36613-wind-wieb"
+    "source": "https://swarfarm.com/bestiary/36613-wind-irren"
   },
-  "Wieb|Light|4|A1": {
-    "name": "Wieb",
+  "Irren|Light|4|A1": {
+    "name": "Irren",
     "element": "Light",
     "naturalStars": 4,
     "baseStars": 5,
@@ -153898,10 +153923,10 @@
       "mainStats": {},
       "subStats": []
     },
-    "source": "https://swarfarm.com/bestiary/36614-light-wieb"
+    "source": "https://swarfarm.com/bestiary/36614-light-irren"
   },
-  "Wieb|Dark|4|A1": {
-    "name": "Wieb",
+  "Irren|Dark|4|A1": {
+    "name": "Irren",
     "element": "Dark",
     "naturalStars": 4,
     "baseStars": 5,
@@ -154039,6 +154064,6 @@
       "mainStats": {},
       "subStats": []
     },
-    "source": "https://swarfarm.com/bestiary/36615-dark-wieb"
+    "source": "https://swarfarm.com/bestiary/36615-dark-irren"
   }
 }
