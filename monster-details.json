@@ -121443,7 +121443,7 @@
         "description": "Increases your Attack Power and grants Endure effect on yourself for 1 turn, and attacks the enemy target 4 times with attacks that always land as a Critical Hit. In addition, decreases your skill cooldown by 1 turn each if each hit's damage is 10% or more of the enemy's MAX HP.",
         "slot": 3,
         "cooltime": 5,
-        "hits": 1,
+        "hits": 4,
         "passive": false,
         "aoe": false,
         "multiplier": "2.3*{ATK}",
