@@ -154065,5 +154065,1374 @@
       "subStats": []
     },
     "source": "https://swarfarm.com/bestiary/36615-dark-irren"
+  },
+  "Hadar|Water|5|A1": {
+    "name": "Hadar",
+    "element": "Water",
+    "naturalStars": 5,
+    "baseStars": 6,
+    "awakeningLevel": 1,
+    "isSecondAwakening": false,
+    "familyId": 36800,
+    "com2usId": 36811,
+    "archetype": "HP",
+    "stats": {
+      "HP": 12510,
+      "ATK": 637,
+      "DEF": 670,
+      "SPD": 100,
+      "CRI Rate": 15,
+      "CRI Dmg": 50,
+      "Resistance": 15,
+      "Accuracy": 25
+    },
+    "baseStats": {
+      "HP": 12510,
+      "ATK": 637,
+      "DEF": 670,
+      "SPD": 100
+    },
+    "skills": [
+      {
+        "id": 5472,
+        "name": "Energy Burst",
+        "description": "Attacks the enemy to remove 1 beneficial effect with a 50% chance. Afterwards, grants HP Recovery on yourself for 1 turn.",
+        "slot": 1,
+        "cooltime": null,
+        "hits": 1,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "3.8*{ATK}",
+        "scalesWith": [
+          "ATK"
+        ],
+        "effects": [
+          "Remove Buff",
+          "Recovery"
+        ],
+        "upgrades": [
+          {
+            "effect": "Damage +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Effect Rate +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Effect Rate +{0}%",
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "id": 5477,
+        "name": "Counter Blast",
+        "description": "Attacks the enemy to deal damage equal to 15% of your MAX HP. Afterwards, grants Counterattack on yourself for 2 turns.",
+        "slot": 2,
+        "cooltime": 4,
+        "hits": 1,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "0.15*{MAX HP} (Fixed)",
+        "scalesWith": [
+          "MAX HP"
+        ],
+        "effects": [
+          "Counter"
+        ],
+        "upgrades": [
+          {
+            "effect": "Damage +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 15
+          },
+          {
+            "effect": "Cooltime Turn -{0}",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "id": 5482,
+        "name": "Purge Cannon",
+        "description": "Removes all beneficial effects and harmful effects granted on yourself, and then attacks the enemy to deal damage equal to 20% of your MAX HP. For each effect removed, deals additional damage equal to 15% of your MAX HP (up to 30%) and recovers your HP by 15%.",
+        "slot": 3,
+        "cooltime": 5,
+        "hits": 1,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "0.2*{MAX HP} (Fixed)",
+        "scalesWith": [
+          "MAX HP"
+        ],
+        "effects": [
+          "Cleanse",
+          "Increase Damage",
+          "Heal"
+        ],
+        "upgrades": [
+          {
+            "effect": "Cooltime Turn -{0}",
+            "amount": 1
+          }
+        ]
+      }
+    ],
+    "leaderSkill": "Defense 44% Arena",
+    "awakening": "",
+    "awakeningCost": [],
+    "skillUpsToMax": 10,
+    "canAwaken": true,
+    "obtainable": true,
+    "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0243_1_1.png",
+    "runes": {
+      "sets": [],
+      "mainStats": {},
+      "subStats": []
+    },
+    "source": "https://swarfarm.com/bestiary/36801-water-starship-commando"
+  },
+  "Aldebaran|Fire|5|A1": {
+    "name": "Aldebaran",
+    "element": "Fire",
+    "naturalStars": 5,
+    "baseStars": 6,
+    "awakeningLevel": 1,
+    "isSecondAwakening": false,
+    "familyId": 36800,
+    "com2usId": 36812,
+    "archetype": "HP",
+    "stats": {
+      "HP": 12180,
+      "ATK": 648,
+      "DEF": 681,
+      "SPD": 100,
+      "CRI Rate": 15,
+      "CRI Dmg": 50,
+      "Resistance": 40,
+      "Accuracy": 0
+    },
+    "baseStats": {
+      "HP": 12180,
+      "ATK": 648,
+      "DEF": 681,
+      "SPD": 100
+    },
+    "skills": [
+      {
+        "id": 5473,
+        "name": "Energy Burst",
+        "description": "Attacks the enemy to remove 1 beneficial effect with a 50% chance. Afterwards, grants HP Recovery on yourself for 1 turn.",
+        "slot": 1,
+        "cooltime": null,
+        "hits": 1,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "3.8*{ATK}",
+        "scalesWith": [
+          "ATK"
+        ],
+        "effects": [
+          "Remove Buff",
+          "Recovery"
+        ],
+        "upgrades": [
+          {
+            "effect": "Damage +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Effect Rate +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Effect Rate +{0}%",
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "id": 5478,
+        "name": "Counter Blast",
+        "description": "Attacks the enemy to deal damage equal to 15% of your MAX HP. Afterwards, grants Counterattack on yourself for 2 turns.",
+        "slot": 2,
+        "cooltime": 4,
+        "hits": 1,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "0.15*{MAX HP} (Fixed)",
+        "scalesWith": [
+          "MAX HP"
+        ],
+        "effects": [
+          "Counter"
+        ],
+        "upgrades": [
+          {
+            "effect": "Damage +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 15
+          },
+          {
+            "effect": "Cooltime Turn -{0}",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "id": 5483,
+        "name": "Warning Shot (Passive)",
+        "description": "When attacked by an enemy with a higher Attack Speed than yours, decreases the damage taken in proportion to the difference in Attack Speed. In addition, when attacking an enemy with a higher Attack Speed than yours, performs an additional attack on the target to deal damage proportionate to your MAX HP. [Automatic Effect]",
+        "slot": 3,
+        "cooltime": null,
+        "hits": 0,
+        "passive": true,
+        "aoe": false,
+        "multiplier": "0.19*{MAX HP}",
+        "scalesWith": [
+          "MAX HP"
+        ],
+        "effects": [
+          "Decrease Damage",
+          "Additional Attack"
+        ],
+        "upgrades": [
+          {
+            "effect": "Damage +{0}%",
+            "amount": 20
+          }
+        ]
+      }
+    ],
+    "leaderSkill": "Accuracy 55% Arena",
+    "awakening": "",
+    "awakeningCost": [],
+    "skillUpsToMax": 10,
+    "canAwaken": true,
+    "obtainable": true,
+    "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0243_1_2.png",
+    "runes": {
+      "sets": [],
+      "mainStats": {},
+      "subStats": []
+    },
+    "source": "https://swarfarm.com/bestiary/36802-fire-starship-commando"
+  },
+  "Deneb|Wind|5|A1": {
+    "name": "Deneb",
+    "element": "Wind",
+    "naturalStars": 5,
+    "baseStars": 6,
+    "awakeningLevel": 1,
+    "isSecondAwakening": false,
+    "familyId": 36800,
+    "com2usId": 36813,
+    "archetype": "Attack",
+    "stats": {
+      "HP": 10215,
+      "ATK": 801,
+      "DEF": 659,
+      "SPD": 100,
+      "CRI Rate": 15,
+      "CRI Dmg": 50,
+      "Resistance": 40,
+      "Accuracy": 0
+    },
+    "baseStats": {
+      "HP": 10215,
+      "ATK": 801,
+      "DEF": 659,
+      "SPD": 100
+    },
+    "skills": [
+      {
+        "id": 5474,
+        "name": "Energy Burst",
+        "description": "Attacks the enemy to remove 1 beneficial effect with a 50% chance. Afterwards, grants HP Recovery on yourself for 1 turn.",
+        "slot": 1,
+        "cooltime": null,
+        "hits": 1,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "3.8*{ATK}",
+        "scalesWith": [
+          "ATK"
+        ],
+        "effects": [
+          "Remove Buff",
+          "Recovery"
+        ],
+        "upgrades": [
+          {
+            "effect": "Damage +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Effect Rate +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Effect Rate +{0}%",
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "id": 5479,
+        "name": "Crazy Shot",
+        "description": "Attacks the enemy to deal damage that ignores all beneficial effects that reduce damage taken. Afterwards, attacks all enemies to remove all beneficial effects with a 50% chance.",
+        "slot": 2,
+        "cooltime": 4,
+        "hits": 1,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "4.9*{ATK}",
+        "scalesWith": [
+          "ATK"
+        ],
+        "effects": [
+          "Ignore Damage Reduction",
+          "Additional Attack",
+          "Remove Buff"
+        ],
+        "upgrades": [
+          {
+            "effect": "Damage +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Effect Rate +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 15
+          },
+          {
+            "effect": "Effect Rate +{0}%",
+            "amount": 15
+          },
+          {
+            "effect": "Cooltime Turn -{0}",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "id": 5484,
+        "name": "Interceptor (Passive)",
+        "description": "When attacking an enemy with no beneficial effects, performs an additional attack on the target and blocks it from receiving beneficial effects for 1 turn. This attack won't land as a Glancing Hit. [Automatic Effect]",
+        "slot": 3,
+        "cooltime": null,
+        "hits": 0,
+        "passive": true,
+        "aoe": false,
+        "multiplier": "1.1*{ATK}",
+        "scalesWith": [
+          "ATK"
+        ],
+        "effects": [
+          "Additional Attack",
+          "Guaranteed Not Glance Hit"
+        ],
+        "upgrades": [
+          {
+            "effect": "Damage +{0}%",
+            "amount": 20
+          }
+        ]
+      }
+    ],
+    "leaderSkill": "Critical Rate 33% Arena",
+    "awakening": "",
+    "awakeningCost": [],
+    "skillUpsToMax": 11,
+    "canAwaken": true,
+    "obtainable": true,
+    "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0243_1_3.png",
+    "runes": {
+      "sets": [],
+      "mainStats": {},
+      "subStats": []
+    },
+    "source": "https://swarfarm.com/bestiary/36803-wind-starship-commando"
+  },
+  "Sirius|Light|5|A1": {
+    "name": "Sirius",
+    "element": "Light",
+    "naturalStars": 5,
+    "baseStars": 6,
+    "awakeningLevel": 1,
+    "isSecondAwakening": false,
+    "familyId": 36800,
+    "com2usId": 36814,
+    "archetype": "HP",
+    "stats": {
+      "HP": 12675,
+      "ATK": 593,
+      "DEF": 703,
+      "SPD": 100,
+      "CRI Rate": 15,
+      "CRI Dmg": 50,
+      "Resistance": 15,
+      "Accuracy": 25
+    },
+    "baseStats": {
+      "HP": 12675,
+      "ATK": 593,
+      "DEF": 703,
+      "SPD": 100
+    },
+    "skills": [
+      {
+        "id": 5475,
+        "name": "Energy Burst",
+        "description": "Attacks the enemy to remove 1 beneficial effect with a 50% chance. Afterwards, grants HP Recovery on yourself for 1 turn.",
+        "slot": 1,
+        "cooltime": null,
+        "hits": 1,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "3.8*{ATK}",
+        "scalesWith": [
+          "ATK"
+        ],
+        "effects": [
+          "Remove Buff",
+          "Recovery"
+        ],
+        "upgrades": [
+          {
+            "effect": "Damage +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Effect Rate +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Effect Rate +{0}%",
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "id": 5480,
+        "name": "Counter Blast",
+        "description": "Attacks the enemy to deal damage equal to 15% of your MAX HP. Afterwards, grants Counterattack on yourself for 2 turns.",
+        "slot": 2,
+        "cooltime": 4,
+        "hits": 1,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "0.15*{MAX HP} (Fixed)",
+        "scalesWith": [
+          "MAX HP"
+        ],
+        "effects": [
+          "Counter"
+        ],
+        "upgrades": [
+          {
+            "effect": "Damage +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 15
+          },
+          {
+            "effect": "Cooltime Turn -{0}",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "id": 5485,
+        "name": "Orbital Strike",
+        "description": "Attacks all enemies to deal damage equal to 4% of your MAX HP. Whenever you receive a beneficial effect or remove 1 beneficial effect from an enemy, charges [Orbital Strike] by 1, up to 10. When you use the skill, deals additional damage equal to 4% of your MAX HP per charge, then resets the charge count. In addition, if you take fatal damage from an attack during the enemy's turn while this skill is available, instantly uses [Orbital Strike] and dies.",
+        "slot": 3,
+        "cooltime": 3,
+        "hits": 1,
+        "passive": false,
+        "aoe": true,
+        "multiplier": "0.04*{MAX HP} (Fixed)",
+        "scalesWith": [
+          "MAX HP"
+        ],
+        "effects": [
+          "Orbital Strike"
+        ],
+        "upgrades": [
+          {
+            "effect": "Cooltime Turn -{0}",
+            "amount": 1
+          }
+        ]
+      }
+    ],
+    "leaderSkill": "HP 44% Arena",
+    "awakening": "",
+    "awakeningCost": [],
+    "skillUpsToMax": 10,
+    "canAwaken": true,
+    "obtainable": true,
+    "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0243_1_4.png",
+    "runes": {
+      "sets": [],
+      "mainStats": {},
+      "subStats": []
+    },
+    "source": "https://swarfarm.com/bestiary/36804-light-starship-commando"
+  },
+  "Thuban|Dark|5|A1": {
+    "name": "Thuban",
+    "element": "Dark",
+    "naturalStars": 5,
+    "baseStars": 6,
+    "awakeningLevel": 1,
+    "isSecondAwakening": false,
+    "familyId": 36800,
+    "com2usId": 36815,
+    "archetype": "Attack",
+    "stats": {
+      "HP": 10380,
+      "ATK": 812,
+      "DEF": 637,
+      "SPD": 100,
+      "CRI Rate": 15,
+      "CRI Dmg": 50,
+      "Resistance": 15,
+      "Accuracy": 25
+    },
+    "baseStats": {
+      "HP": 10380,
+      "ATK": 812,
+      "DEF": 637,
+      "SPD": 100
+    },
+    "skills": [
+      {
+        "id": 5476,
+        "name": "Energy Burst",
+        "description": "Attacks the enemy to remove 1 beneficial effect with a 50% chance. Afterwards, grants HP Recovery on yourself for 1 turn.",
+        "slot": 1,
+        "cooltime": null,
+        "hits": 1,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "3.8*{ATK}",
+        "scalesWith": [
+          "ATK"
+        ],
+        "effects": [],
+        "upgrades": [
+          {
+            "effect": "Damage +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Effect Rate +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Effect Rate +{0}%",
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "id": 5481,
+        "name": "Crazy Shot",
+        "description": "Attacks the enemy to deal damage that ignores all beneficial effects that reduce damage taken. Afterwards, attacks all enemies to remove all beneficial effects with a 50% chance.",
+        "slot": 2,
+        "cooltime": 4,
+        "hits": 1,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "4.9*{ATK}",
+        "scalesWith": [
+          "ATK"
+        ],
+        "effects": [
+          "Ignore Damage Reduction",
+          "Additional Attack",
+          "Remove Buff"
+        ],
+        "upgrades": [
+          {
+            "effect": "Damage +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Effect Rate +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 15
+          },
+          {
+            "effect": "Effect Rate +{0}%",
+            "amount": 15
+          },
+          {
+            "effect": "Cooltime Turn -{0}",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "id": 5486,
+        "name": "Remote Trigger (Passive)",
+        "description": "Installs a bomb that detonates after 2 turns with a 50% chance on each attack. If the target already has a bomb, detonates the bomb instantly. [Automatic Effect]",
+        "slot": 3,
+        "cooltime": null,
+        "hits": 0,
+        "passive": true,
+        "aoe": false,
+        "multiplier": "",
+        "scalesWith": [],
+        "effects": [
+          "Bomb",
+          "Detonate Bomb"
+        ],
+        "upgrades": [
+          {
+            "effect": "Damage +{0}%",
+            "amount": 15
+          }
+        ]
+      }
+    ],
+    "leaderSkill": "Attack Power 44% Arena",
+    "awakening": "",
+    "awakeningCost": [],
+    "skillUpsToMax": 11,
+    "canAwaken": true,
+    "obtainable": true,
+    "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0243_1_5.png",
+    "runes": {
+      "sets": [],
+      "mainStats": {},
+      "subStats": []
+    },
+    "source": "https://swarfarm.com/bestiary/36805-dark-starship-commando"
+  },
+  "Europa|Water|4|A1": {
+    "name": "Europa",
+    "element": "Water",
+    "naturalStars": 4,
+    "baseStars": 5,
+    "awakeningLevel": 1,
+    "isSecondAwakening": false,
+    "familyId": 36900,
+    "com2usId": 36911,
+    "archetype": "Support",
+    "stats": {
+      "HP": 10380,
+      "ATK": 582,
+      "DEF": 703,
+      "SPD": 105,
+      "CRI Rate": 15,
+      "CRI Dmg": 50,
+      "Resistance": 15,
+      "Accuracy": 0
+    },
+    "baseStats": {
+      "HP": 7635,
+      "ATK": 428,
+      "DEF": 517,
+      "SPD": 105
+    },
+    "skills": [
+      {
+        "id": 5487,
+        "name": "Energy Cannon",
+        "description": "Attacks the enemy target and recovers the HP of an ally with the lowest HP ratio by 15%.",
+        "slot": 1,
+        "cooltime": null,
+        "hits": 1,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "3.8*{ATK}",
+        "scalesWith": [
+          "ATK"
+        ],
+        "effects": [
+          "Heal"
+        ],
+        "upgrades": [
+          {
+            "effect": "Damage +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Recovery +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Recovery +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Recovery +{0}%",
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "id": 5492,
+        "name": "Support Drone · Attack",
+        "description": "Grants Drone on the ally target. The ally granted with Drone deals 30% more damage to enemies. An ally can only have a single Drone at a time.",
+        "slot": 2,
+        "cooltime": 5,
+        "hits": 0,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "",
+        "scalesWith": [],
+        "effects": [
+          "Support Drone - Attack"
+        ],
+        "upgrades": [
+          {
+            "effect": "Cooltime Turn -{0}",
+            "amount": 1
+          },
+          {
+            "effect": "Cooltime Turn -{0}",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "id": 5497,
+        "name": "Repair Mode",
+        "description": "Grants Invincible and HP Recovery on the ally target for 2 turns. Afterwards, gains a turn instantly.",
+        "slot": 3,
+        "cooltime": 5,
+        "hits": 0,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "",
+        "scalesWith": [],
+        "effects": [
+          "Invincible",
+          "Recovery",
+          "Additional Turn"
+        ],
+        "upgrades": [
+          {
+            "effect": "Cooltime Turn -{0}",
+            "amount": 1
+          }
+        ]
+      }
+    ],
+    "leaderSkill": "Critical Rate 19% General",
+    "awakening": "",
+    "awakeningCost": [],
+    "skillUpsToMax": 9,
+    "canAwaken": true,
+    "obtainable": true,
+    "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0242_1_1.png",
+    "runes": {
+      "sets": [],
+      "mainStats": {},
+      "subStats": []
+    },
+    "source": "https://swarfarm.com/bestiary/36901-water-starship-operator"
+  },
+  "Io|Fire|4|A1": {
+    "name": "Io",
+    "element": "Fire",
+    "naturalStars": 4,
+    "baseStars": 5,
+    "awakeningLevel": 1,
+    "isSecondAwakening": false,
+    "familyId": 36900,
+    "com2usId": 36912,
+    "archetype": "Support",
+    "stats": {
+      "HP": 10050,
+      "ATK": 593,
+      "DEF": 714,
+      "SPD": 105,
+      "CRI Rate": 15,
+      "CRI Dmg": 50,
+      "Resistance": 15,
+      "Accuracy": 0
+    },
+    "baseStats": {
+      "HP": 7380,
+      "ATK": 436,
+      "DEF": 525,
+      "SPD": 105
+    },
+    "skills": [
+      {
+        "id": 5488,
+        "name": "Energy Cannon",
+        "description": "Attacks the enemy target and recovers the HP of an ally with the lowest HP ratio by 15%.",
+        "slot": 1,
+        "cooltime": null,
+        "hits": 1,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "3.8*{ATK}",
+        "scalesWith": [
+          "ATK"
+        ],
+        "effects": [
+          "Heal"
+        ],
+        "upgrades": [
+          {
+            "effect": "Damage +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Recovery +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Recovery +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Recovery +{0}%",
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "id": 5493,
+        "name": "Support Drone · Attack",
+        "description": "Grants Drone on the ally target. The ally granted with Drone deals 30% more damage to enemies. An ally can only have a single Drone at a time.",
+        "slot": 2,
+        "cooltime": 5,
+        "hits": 0,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "",
+        "scalesWith": [],
+        "effects": [
+          "Support Drone - Attack"
+        ],
+        "upgrades": [
+          {
+            "effect": "Cooltime Turn -{0}",
+            "amount": 1
+          },
+          {
+            "effect": "Cooltime Turn -{0}",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "id": 5498,
+        "name": "Defense Field",
+        "description": "Increases the Defense of all allies for 2 turns and decreases the cooldown of all other allies by 2 turns.",
+        "slot": 3,
+        "cooltime": 5,
+        "hits": 1,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "",
+        "scalesWith": [],
+        "effects": [
+          "Increase DEF",
+          "Reduce Cooltime"
+        ],
+        "upgrades": [
+          {
+            "effect": "Cooltime Turn -{0}",
+            "amount": 1
+          }
+        ]
+      }
+    ],
+    "leaderSkill": "Resistance 30% General",
+    "awakening": "",
+    "awakeningCost": [],
+    "skillUpsToMax": 9,
+    "canAwaken": true,
+    "obtainable": true,
+    "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0242_1_2.png",
+    "runes": {
+      "sets": [],
+      "mainStats": {},
+      "subStats": []
+    },
+    "source": "https://swarfarm.com/bestiary/36902-fire-starship-operator"
+  },
+  "Arielle|Wind|4|A1": {
+    "name": "Arielle",
+    "element": "Wind",
+    "naturalStars": 4,
+    "baseStars": 5,
+    "awakeningLevel": 1,
+    "isSecondAwakening": false,
+    "familyId": 36900,
+    "com2usId": 36913,
+    "archetype": "Support",
+    "stats": {
+      "HP": 10710,
+      "ATK": 582,
+      "DEF": 681,
+      "SPD": 105,
+      "CRI Rate": 15,
+      "CRI Dmg": 50,
+      "Resistance": 15,
+      "Accuracy": 0
+    },
+    "baseStats": {
+      "HP": 7875,
+      "ATK": 428,
+      "DEF": 500,
+      "SPD": 105
+    },
+    "skills": [
+      {
+        "id": 5489,
+        "name": "Energy Cannon",
+        "description": "Attacks the enemy target and recovers the HP of an ally with the lowest HP ratio by 15%.",
+        "slot": 1,
+        "cooltime": null,
+        "hits": 1,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "3.8*{ATK}",
+        "scalesWith": [
+          "ATK"
+        ],
+        "effects": [
+          "Heal"
+        ],
+        "upgrades": [
+          {
+            "effect": "Damage +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Recovery +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Recovery +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Recovery +{0}%",
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "id": 5494,
+        "name": "Support Drone · Defense",
+        "description": "Grants Drone on the ally target. The ally granted with Drone receives 25% less damage from enemies. An ally can only have a single Drone at a time.",
+        "slot": 2,
+        "cooltime": 4,
+        "hits": 0,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "",
+        "scalesWith": [],
+        "effects": [
+          "Support Drone - Defense"
+        ],
+        "upgrades": [
+          {
+            "effect": "Cooltime Turn -{0}",
+            "amount": 1
+          },
+          {
+            "effect": "Cooltime Turn -{0}",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "id": 5499,
+        "name": "Auto Repair (Passive)",
+        "description": "Whenever you gain a turn, recovers your HP and the HP of the ally granted with Drone by 15%. [Automatic Effect]",
+        "slot": 3,
+        "cooltime": null,
+        "hits": 0,
+        "passive": true,
+        "aoe": false,
+        "multiplier": "",
+        "scalesWith": [],
+        "effects": [
+          "Heal",
+          "Heal"
+        ],
+        "upgrades": [
+          {
+            "effect": "Recovery +{0}%",
+            "amount": 15
+          }
+        ]
+      }
+    ],
+    "leaderSkill": "Defense 25% General",
+    "awakening": "",
+    "awakeningCost": [],
+    "skillUpsToMax": 9,
+    "canAwaken": true,
+    "obtainable": true,
+    "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0242_1_3.png",
+    "runes": {
+      "sets": [],
+      "mainStats": {},
+      "subStats": []
+    },
+    "source": "https://swarfarm.com/bestiary/36903-wind-starship-operator"
+  },
+  "Hyperion|Light|4|A1": {
+    "name": "Hyperion",
+    "element": "Light",
+    "naturalStars": 4,
+    "baseStars": 5,
+    "awakeningLevel": 1,
+    "isSecondAwakening": false,
+    "familyId": 36900,
+    "com2usId": 36914,
+    "archetype": "Support",
+    "stats": {
+      "HP": 10545,
+      "ATK": 571,
+      "DEF": 703,
+      "SPD": 105,
+      "CRI Rate": 15,
+      "CRI Dmg": 50,
+      "Resistance": 15,
+      "Accuracy": 0
+    },
+    "baseStats": {
+      "HP": 7755,
+      "ATK": 420,
+      "DEF": 517,
+      "SPD": 105
+    },
+    "skills": [
+      {
+        "id": 5490,
+        "name": "Energy Cannon",
+        "description": "Attacks the enemy target and recovers the HP of an ally with the lowest HP ratio by 15%.",
+        "slot": 1,
+        "cooltime": null,
+        "hits": 1,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "3.8*{ATK}",
+        "scalesWith": [
+          "ATK"
+        ],
+        "effects": [
+          "Heal"
+        ],
+        "upgrades": [
+          {
+            "effect": "Damage +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Recovery +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Recovery +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Recovery +{0}%",
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "id": 5495,
+        "name": "Support Drone · Defense",
+        "description": "Grants Drone on the ally target. The ally granted with Drone receives 25% less damage from enemies. An ally can only have a single Drone at a time.",
+        "slot": 2,
+        "cooltime": 4,
+        "hits": 0,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "",
+        "scalesWith": [],
+        "effects": [
+          "Support Drone - Defense"
+        ],
+        "upgrades": [
+          {
+            "effect": "Cooltime Turn -{0}",
+            "amount": 1
+          },
+          {
+            "effect": "Cooltime Turn -{0}",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "id": 5500,
+        "name": "Reboot Link (Passive)",
+        "description": "Gains immunity against inability effects. In addition, the ally granted with Drone also gains immunity against inability effects. If the ally target is under an inability effect when you grant Drone, removes the inability effects. [Automatic Effect]",
+        "slot": 3,
+        "cooltime": null,
+        "hits": 0,
+        "passive": true,
+        "aoe": false,
+        "multiplier": "",
+        "scalesWith": [],
+        "effects": [
+          "Immune to Inability Effects",
+          "Immune to Inability Effects",
+          "Cleanse"
+        ],
+        "upgrades": []
+      }
+    ],
+    "leaderSkill": "HP 25% General",
+    "awakening": "",
+    "awakeningCost": [],
+    "skillUpsToMax": 8,
+    "canAwaken": true,
+    "obtainable": true,
+    "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0242_1_4.png",
+    "runes": {
+      "sets": [],
+      "mainStats": {},
+      "subStats": []
+    },
+    "source": "https://swarfarm.com/bestiary/36904-light-starship-operator"
+  },
+  "Charon|Dark|4|A1": {
+    "name": "Charon",
+    "element": "Dark",
+    "naturalStars": 4,
+    "baseStars": 5,
+    "awakeningLevel": 1,
+    "isSecondAwakening": false,
+    "familyId": 36900,
+    "com2usId": 36915,
+    "archetype": "Support",
+    "stats": {
+      "HP": 10875,
+      "ATK": 593,
+      "DEF": 659,
+      "SPD": 105,
+      "CRI Rate": 15,
+      "CRI Dmg": 50,
+      "Resistance": 15,
+      "Accuracy": 0
+    },
+    "baseStats": {
+      "HP": 7995,
+      "ATK": 436,
+      "DEF": 484,
+      "SPD": 105
+    },
+    "skills": [
+      {
+        "id": 5491,
+        "name": "Energy Cannon",
+        "description": "Attacks the enemy target and recovers the HP of an ally with the lowest HP ratio by 15%.",
+        "slot": 1,
+        "cooltime": null,
+        "hits": 1,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "3.8*{ATK}",
+        "scalesWith": [
+          "ATK"
+        ],
+        "effects": [
+          "Heal"
+        ],
+        "upgrades": [
+          {
+            "effect": "Damage +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Recovery +{0}%",
+            "amount": 5
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Recovery +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Damage +{0}%",
+            "amount": 10
+          },
+          {
+            "effect": "Recovery +{0}%",
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "id": 5496,
+        "name": "Support Drone · Attack",
+        "description": "Grants Drone on the ally target. The ally granted with Drone deals 30% more damage to enemies. An ally can only have a single Drone at a time.",
+        "slot": 2,
+        "cooltime": 5,
+        "hits": 0,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "",
+        "scalesWith": [],
+        "effects": [
+          "Support Drone - Attack"
+        ],
+        "upgrades": [
+          {
+            "effect": "Cooltime Turn -{0}",
+            "amount": 1
+          },
+          {
+            "effect": "Cooltime Turn -{0}",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "id": 5501,
+        "name": "Offense Field",
+        "description": "Increases the Attack Power of all allies for 3 turns and grants them Immunity for 3 turns.",
+        "slot": 3,
+        "cooltime": 5,
+        "hits": 0,
+        "passive": false,
+        "aoe": false,
+        "multiplier": "",
+        "scalesWith": [],
+        "effects": [
+          "Increase ATK",
+          "Immunity"
+        ],
+        "upgrades": [
+          {
+            "effect": "Cooltime Turn -{0}",
+            "amount": 1
+          }
+        ]
+      }
+    ],
+    "leaderSkill": "Attack Speed 19% General",
+    "awakening": "",
+    "awakeningCost": [],
+    "skillUpsToMax": 9,
+    "canAwaken": true,
+    "obtainable": true,
+    "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0242_1_5.png",
+    "runes": {
+      "sets": [],
+      "mainStats": {},
+      "subStats": []
+    },
+    "source": "https://swarfarm.com/bestiary/36905-dark-starship-operator"
   }
 }

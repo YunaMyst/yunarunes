@@ -5,7 +5,7 @@
     "language": "pt-PT",
     "generatedBy": "YunaRunes",
     "filter": "playable unique monsters; base/awakened/2A counted as one",
-    "playableMonsters": 1079,
+    "playableMonsters": 1089,
     "awakeningVariantsCollapsed": true
   },
   "monsters": [
@@ -224,6 +224,18 @@
       "isSecondAwakening": false,
       "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0014_3_2.png",
       "detailsKey": "Akroma|Light|5|A1"
+    },
+    {
+      "id": 3164,
+      "name": "Aldebaran",
+      "element": "Fire",
+      "family": "36800",
+      "role": "HP",
+      "stars": 5,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0243_1_2.png",
+      "detailsKey": "Aldebaran|Fire|5|A1"
     },
     {
       "id": 2411,
@@ -608,6 +620,18 @@
       "isSecondAwakening": false,
       "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0019_0_2.png",
       "detailsKey": "Ariel|Water|5|A1"
+    },
+    {
+      "id": 3175,
+      "name": "Arielle",
+      "element": "Wind",
+      "family": "36900",
+      "role": "Support",
+      "stars": 4,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0242_1_3.png",
+      "detailsKey": "Arielle|Wind|4|A1"
     },
     {
       "id": 162,
@@ -1750,6 +1774,18 @@
       "detailsKey": "Charlotte|Wind|5|A1"
     },
     {
+      "id": 3177,
+      "name": "Charon",
+      "element": "Dark",
+      "family": "36900",
+      "role": "Support",
+      "stars": 4,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0242_1_5.png",
+      "detailsKey": "Charon|Dark|4|A1"
+    },
+    {
       "id": 546,
       "name": "Chasun",
       "element": "Wind",
@@ -2348,6 +2384,18 @@
       "isSecondAwakening": false,
       "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0006_2_1.png",
       "detailsKey": "Delphoi|Wind|4|A1"
+    },
+    {
+      "id": 3165,
+      "name": "Deneb",
+      "element": "Wind",
+      "family": "36800",
+      "role": "Attack",
+      "stars": 5,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0243_1_3.png",
+      "detailsKey": "Deneb|Wind|5|A1"
     },
     {
       "id": 2550,
@@ -3356,6 +3404,18 @@
       "isSecondAwakening": false,
       "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0132_1_4.png",
       "detailsKey": "Eunbee and Sapsaree|Light|4|A1"
+    },
+    {
+      "id": 3173,
+      "name": "Europa",
+      "element": "Water",
+      "family": "36900",
+      "role": "Support",
+      "stars": 4,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0242_1_1.png",
+      "detailsKey": "Europa|Water|4|A1"
     },
     {
       "id": 679,
@@ -4462,6 +4522,18 @@
       "detailsKey": "Gyomei Himejima|Wind|5|A1"
     },
     {
+      "id": 3163,
+      "name": "Hadar",
+      "element": "Water",
+      "family": "36800",
+      "role": "HP",
+      "stars": 5,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0243_1_1.png",
+      "detailsKey": "Hadar|Water|5|A1"
+    },
+    {
       "id": 1602,
       "name": "Haegang",
       "element": "Water",
@@ -5086,6 +5158,18 @@
       "detailsKey": "Hyllus|Light|5|A1"
     },
     {
+      "id": 3176,
+      "name": "Hyperion",
+      "element": "Light",
+      "family": "36900",
+      "role": "Support",
+      "stars": 4,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0242_1_4.png",
+      "detailsKey": "Hyperion|Light|4|A1"
+    },
+    {
       "id": 2165,
       "name": "Ian",
       "element": "Light",
@@ -5240,6 +5324,18 @@
       "isSecondAwakening": false,
       "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0170_1_3.png",
       "detailsKey": "Inosuke Hashibira|Wind|4|A1"
+    },
+    {
+      "id": 3174,
+      "name": "Io",
+      "element": "Fire",
+      "family": "36900",
+      "role": "Support",
+      "stars": 4,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0242_1_2.png",
+      "detailsKey": "Io|Fire|4|A1"
     },
     {
       "id": 661,
@@ -10690,6 +10786,18 @@
       "detailsKey": "Sin|Fire|3|A1"
     },
     {
+      "id": 3166,
+      "name": "Sirius",
+      "element": "Light",
+      "family": "36800",
+      "role": "HP",
+      "stars": 5,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0243_1_4.png",
+      "detailsKey": "Sirius|Light|5|A1"
+    },
+    {
       "id": 2539,
       "name": "Sisroo",
       "element": "Water",
@@ -11588,6 +11696,18 @@
       "isSecondAwakening": true,
       "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0071_3_4.png",
       "detailsKey": "Thrain|Dark|3|A2"
+    },
+    {
+      "id": 3167,
+      "name": "Thuban",
+      "element": "Dark",
+      "family": "36800",
+      "role": "Attack",
+      "stars": 5,
+      "awakeningLevel": 1,
+      "isSecondAwakening": false,
+      "image": "https://swarfarm.com/static/herders/images/monsters/unit_icon_0243_1_5.png",
+      "detailsKey": "Thuban|Dark|5|A1"
     },
     {
       "id": 1003,
